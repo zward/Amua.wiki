@@ -1,6 +1,3 @@
-# Decision Trees
-Amua contains a rich set of features for developing Decision Tree models. 
-
 ## Node Types
 Decision trees are comprised of 3 types of nodes:
 
