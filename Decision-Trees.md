@@ -1,9 +1,15 @@
+## Contents
+1. Model Workspace and Properties
+2. Building a Tree
+3. Running the Tree
+4. Display Options
+
 ## Model Workspace and Properties
 
 ### Workspace Layout
 The workspace for decision trees is comprised of 3 resizable components:
 
-![Terminal node](https://github.com/zward/Amua/blob/gh-pages/images/treeWorkspace.png)
+![Workspace](https://github.com/zward/Amua/blob/gh-pages/images/treeWorkspace.png)
 
 1. Canvas: The model is displayed on the main canvas which can be edited by using the toolbar or by right-clicking on model nodes.
 2. Variable Sidebar: The sidebar displays variables used in the model.  The sidebar can be collapsed/expanded by pressing the small triangle buttons on the sidebar.
@@ -21,7 +27,7 @@ By default, decision trees in Amua are created with Costs as the outcome of inte
 #### Decimal Precision
 The number of decimal places reported by the model can also be specified here.
 
-## Building a Decision Tree
+## Building a Tree
 ### Node Types
 Decision trees are comprised of 3 types of nodes:
    * ![Decision node](https://github.com/zward/Amua/blob/gh-pages/images/decisionNode_16.png) Decision nodes define decision points in the model.  These nodes indicate choices that are under your control.
@@ -29,7 +35,21 @@ Decision trees are comprised of 3 types of nodes:
    * ![Terminal node](https://github.com/zward/Amua/blob/gh-pages/images/terminalNode_16.png) Terminal nodes define the payoffs associated with model outcomes.
 
 ### Adding Nodes
+Child nodes can be added to a selected ![Decision node](https://github.com/zward/Amua/blob/gh-pages/images/decisionNode_16.png) decision or ![Chance node](https://github.com/zward/Amua/blob/gh-pages/images/chanceNode_16.png) chance node in a few ways:
+   * Double-click:  This will add 2 chance nodes to the selected node if it has no children - otherwise only 1 chance node will be added
+   * Toolbar:  Click the appropriate node type on the toolbar to add it to the tree
+   * Right-click:  Right-click on the parent node to show the pop-up menu, then choose Add -> and select the node type
+   * Copy/Paste: Existing sub-trees can be copied and pasted elsewhere in the tree using the Edit menu, pop-up menu, or keyboard shortcuts (Ctrl-C, Ctrl-V)
+
+### Changing Node Types
+![Change type](https://github.com/zward/Amua/blob/gh-pages/images/changeType.png) Chance and terminal nodes can be switched back and forth via the toolbar or the pop-up menu.
+
+### Removing Nodes
+Nodes and sub-trees can be deleted by selecting the node/root of the sub-tree and pressing 'Delete' on the keyboard, or by clicking 'Delete' on the pop-up menu.  Nodes/sub-trees can also be cut and pasted elsewhere using the Edit menu, pop-up menu, or keyboard shortcuts (Ctrl-X, Ctrl-V)
 
 ### Node Attributes
-Probabilities can be entered as decimals, fractions, formulas, or the letter _c_ or _C_ can be entered to indicate complementary probabilities (i.e. sums to 1.0). 
-![Costs](https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png) In addition to defining outcomes for terminal nodes, intermediate costs can also be added to decision or chance nodes. These costs are added to any payoffs that occur later in the branch, so negative numbers should be used to capture costs.
+* Name: Each node can be given a name.  Names do not have to be unique in the tree
+* Probability: Chance nodes must have probabilities that sum to 1.0.  Probabilities can be entered as decimals, fractions, formulas, variables, or the letter _c_ or _C_ can be entered to indicate a complementary probability (i.e. sums to 1.0). 
+* Payoffs: Terminal nodes contain payoff values for each model dimension.  Payoffs can be entered as decimals, fractions, formulas, or variables.
+* Costs: Intermediate costs can also be added to decision or chance nodes by clicking the cost button ![Costs](https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png) on the toolbar or pop-up menu. These costs are added to any payoffs that occur later in the branch, so negative numbers should be used to capture costs.
+Probabilities and payoffs will be evaluated when the field loses focus.  If any errors are detected the text will turn red to indicate a problem.
