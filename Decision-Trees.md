@@ -15,7 +15,7 @@ The workspace for decision trees is comprised of 3 resizable components:
 2. Variable Sidebar: The sidebar displays variables used in the model.  The sidebar can be collapsed/expanded by pressing the small triangle buttons on the sidebar.
 3. Bottom Pane: The bottom area of the screen displays information about the current model.
    * ![Console](https://github.com/zward/Amua/blob/gh-pages/images/console.png) Console: Displays model output and messages 
-   * ![Formula](https://github.com/zward/Amua/blob/gh-pages/images/formula.png) Formula Bar: Editor for probabilities or payoffs.  Variables, functions, and distributions are color-coded for visual ease
+   * ![Formula](https://github.com/zward/Amua/blob/gh-pages/images/formula.png) Formula Bar: Editor for quantitative fields.  Variables, functions, and distributions are color-coded for visual ease
    * ![Notes](https://github.com/zward/Amua/blob/gh-pages/images/notes.png) Notes: Interactive notes pane to display information about nodes in the tree 
 
 ### Model Properties
