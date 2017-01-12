@@ -7,7 +7,7 @@
 6. [Probabilistic (PSA)](#probabilistic) ![PSA](https://github.com/zward/Amua/blob/gh-pages/images/psa.png)
 
 ##Overview
-Amua has several types of sensitivity analyses available.  Sensitivity analyses can only be run on variables, however, so if you want to include a model parameter in a sensitivity analysis make sure that it is defined as a variable first.  You can select which model dimension is explored, or a ratio of two dimensions (such as Cost/QALY) can be selected as the outcome of interest.  All sensitivity results can be exported to CSV files for use in other programs.
+Amua has several types of sensitivity analyses available.  Sensitivity analyses can only be run on [variables](https://github.com/zward/Amua/wiki/Variables), however, so if you want to include a model parameter in a sensitivity analysis make sure that it is defined as a variable first.  You can select which model dimension is explored, or a ratio of two dimensions (such as Cost/QALY) can be selected as the outcome of interest.  All sensitivity results can be exported to CSV files for use in other programs.
 
 ##One Way 
 Performs a one-way sensitivity analysis on the selected variable in the table (highlighted in blue).  Enter a min/max value and the number of intervals.
