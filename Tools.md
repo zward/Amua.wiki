@@ -3,7 +3,7 @@ This tool allows you to visualize a function in terms of _x_.  The [math](https:
 
 ![Plot1](https://github.com/zward/Amua/blob/gh-pages/images/screenPlotFx1.png) 
 
-Selecting multi-plot will add new lines to the existing plot instead of clearing the plot.  This is a good place to explore the in-built distributions.  (Discrete distributions are not currently supported.)
+Selecting multi-plot will add new lines to the existing plot instead of clearing the plot.  This is a good place to explore distributions.  (Discrete distributions are not currently supported.)
 
 Ex: _Comparing the Triangular and Triangular to Beta distributions using the same parameters._
 
