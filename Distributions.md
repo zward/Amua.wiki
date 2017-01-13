@@ -28,8 +28,8 @@ Used to model the number of successes that occur in a fixed number of repeated t
 
 ####Functions
 * `Bin(n,p)`:  Returns a random variable (or EV in base case) from the Binomial distribution. Integer in {0,1,...,_n_}
-* `Bin(k,n,p,f)`: Returns the value of the Binomial PMF at _k_. Probability mass Pr(_X_=_k_)
-* `Bin(k,n,p,F)`: Returns the value of the Binomial CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `Bin(k,n,p,f)`: Returns the value of the Binomial PMF at _k_. Pr(_X_=_k_)
+* `Bin(k,n,p,F)`: Returns the value of the Binomial CDF at _k_. Pr(_X_≤_k_)
 
 ***
 
@@ -41,8 +41,8 @@ Used to model a discrete distribution where all values are equally likely.
 
 ####Functions
 * `DUnif(a,b)`:  Returns a random variable (or EV in base case) from the Discrete Uniform distribution. Integer in {_a_,_a_+1,...,_b_}
-* `DUnif(k,a,b,f)`: Returns the value of the Discrete Uniform PMF at _k_. Probability mass Pr(_X_=_k_)
-* `DUnif(k,a,b,F)`: Returns the value of the Discrete Uniform CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `DUnif(k,a,b,f)`: Returns the value of the Discrete Uniform PMF at _k_. Pr(_X_=_k_)
+* `DUnif(k,a,b,F)`: Returns the value of the Discrete Uniform CDF at _k_. Pr(_X_≤_k_)
 
 ***
 
@@ -53,8 +53,8 @@ Used to model the number of successes that occur before the first failure.
 
 ####Functions
 * `Geom(p)`:  Returns a random variable (or EV in base case) from the Geometric distribution. Integer in {0,1,...}
-* `Geom(k,p,f)`: Returns the value of the Geometric PMF at _k_. Probability mass Pr(_X_=_k_)
-* `Geom(k,p,F)`: Returns the value of the Geometric CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `Geom(k,p,f)`: Returns the value of the Geometric PMF at _k_. Pr(_X_=_k_)
+* `Geom(k,p,F)`: Returns the value of the Geometric CDF at _k_. Pr(_X_≤_k_)
 
 ***
 
@@ -67,8 +67,8 @@ Used to model the number of successes in a fixed number of draws without replace
 
 ####Functions
 * `HGeom(w,b,n)`:  Returns a random variable (or EV in base case) from the Hypergeometric distribution. Integer in {0,1,...,min(_w_,_n_)}
-* `HGeom(k,w,b,n,f)`: Returns the value of the Hypergeometric PMF at _k_. Probability mass Pr(_X_=_k_)
-* `HGeom(k,w,b,n,F)`: Returns the value of the Hypergeometric CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `HGeom(k,w,b,n,f)`: Returns the value of the Hypergeometric PMF at _k_. Pr(_X_=_k_)
+* `HGeom(k,w,b,n,F)`: Returns the value of the Hypergeometric CDF at _k_. Pr(_X_≤_k_)
 
 ***
 
@@ -80,8 +80,8 @@ Used to model the number of successes that occur among repeated trials before a 
 
 ####Functions
 * `NBin(r,p)`:  Returns a random variable (or EV in base case) from the Negative Binomial distribution. Integer in {0,1,...}
-* `NBin(k,r,p,f)`: Returns the value of the Negative Binomial PMF at _k_. Probability mass Pr(_X_=_k_)
-* `NBin(k,r,p,F)`: Returns the value of the Negative Binomial CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `NBin(k,r,p,f)`: Returns the value of the Negative Binomial PMF at _k_. Pr(_X_=_k_)
+* `NBin(k,r,p,F)`: Returns the value of the Negative Binomial CDF at _k_. Pr(_X_≤_k_)
 
 ***
 ###Poisson
@@ -91,8 +91,8 @@ Used to model the number of events that occur in a fixed interval of time/space 
 
 ####Functions
 * `Pois(λ)`:  Returns a random variable (or EV in base case) from the Poisson distribution. Integer in {0,1,...}
-* `Pois(k,λ,f)`: Returns the value of the Poisson  PMF at _k_. Probability mass Pr(_X_=_k_)
-* `Pois(k,λ,F)`: Returns the value of the Poisson  CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `Pois(k,λ,f)`: Returns the value of the Poisson  PMF at _k_. Pr(_X_=_k_)
+* `Pois(k,λ,F)`: Returns the value of the Poisson  CDF at _k_. Pr(_X_≤_k_)
 
 ***
 ###Zipf
@@ -103,8 +103,8 @@ Used to model discrete power law distributions.
 
 ####Functions
 * `Zipf(s,n)`:  Returns a random variable (or EV in base case) from the Zipf distribution. Integer in {1,2,...,n}
-* `Zipf(k,s,n,f)`: Returns the value of the Zipf PMF at _k_. Probability mass Pr(_X_=_k_)
-* `Zipf(k,s,n,F)`: Returns the value of the Zipf CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `Zipf(k,s,n,f)`: Returns the value of the Zipf PMF at _k_. Pr(_X_=_k_)
+* `Zipf(k,s,n,F)`: Returns the value of the Zipf CDF at _k_. Pr(_X_≤_k_)
 
 ***
 
@@ -118,6 +118,6 @@ A continuous distribution bounded by 0 and 1.  Often used to model probabilities
 ####Functions
 * `Beta(a,b)`:  Returns a random variable (or EV in base case) from the Beta distribution. Real number in [0,1]
 * `Beta(x,a,b,f)`: Returns the value of the Beta PDF at _x_.
-* `Beta(x,a,b,F)`: Returns the value of the Beta CDF at _x_. Cumulative probability Pr(_X_≤_x_)
+* `Beta(x,a,b,F)`: Returns the value of the Beta CDF at _x_. Pr(_X_≤_x_)
 
 ***
