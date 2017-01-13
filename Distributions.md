@@ -18,6 +18,7 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
    * [Zipf](#zipf)
 * [Continuous](#continuous-distributions)
    * [Beta](#beta)
+   * [Exponential](#exponential)
 
 ##Discrete Distributions
 ###Binomial
@@ -119,5 +120,16 @@ A continuous distribution bounded by 0 and 1.  Often used to model probabilities
 * `Beta(a,b)`:  Returns a random variable (or EV in base case) from the Beta distribution. Real number in [0,1]
 * `Beta(x,a,b,f)`: Returns the value of the Beta PDF at _x_.
 * `Beta(x,a,b,F)`: Returns the value of the Beta CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Exponential
+Used to model the time between events.
+####Parameters
+* _λ_: Average rate of events (>0)
+
+####Functions
+* `Expo(λ)`:  Returns a random variable (or EV in base case) from the Exponential distribution. Real number >0
+* `Expo(x,λ,f)`: Returns the value of the Exponential PDF at _x_.
+* `Expo(x,λ,F)`: Returns the value of the Exponential CDF at _x_. Pr(_X_≤_x_)
 
 ***
