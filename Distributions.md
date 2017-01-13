@@ -19,6 +19,10 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
 * [Continuous](#continuous-distributions)
    * [Beta](#beta)
    * [Exponential](#exponential)
+   * [Gamma](#gamma)
+   * [Gumbel](#gumbel)
+   * [Laplace](#laplace)
+   * [Logistic](#logistic)
 
 ##Discrete Distributions
 ###Binomial
@@ -133,3 +137,48 @@ Used to model the time between events.
 * `Expo(x,λ,F)`: Returns the value of the Exponential CDF at _x_. Pr(_X_≤_x_)
 
 ***
+###Gamma
+A continuous distribution that yields positive real numbers.
+####Parameters
+* _k_: Shape (>0)
+* _θ_: Scale (>0)
+
+####Functions
+* `Gam(k,θ)`:  Returns a random variable (or EV in base case) from the Gamma distribution. Real number >0
+* `Gam(x,k,θ,f)`: Returns the value of the Gamma PDF at _x_.
+* `Gam(x,k,θ,F)`: Returns the value of the Gamma CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Gumbel
+Used to model the distribution of the extrema (max/min) of a number of samples of various distributions.
+####Parameters
+* _μ_: Location
+* _β_: Scale (>0)
+
+####Functions
+* `Gumb(μ,β)`:  Returns a random variable (or EV in base case) from the Gumbel distribution. Real number
+* `Gumb(x,μ,β,f)`: Returns the value of the Gumbel PDF at _x_.
+* `Gumb(x,μ,β,F)`: Returns the value of the Gumbel CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Laplace
+A continuous distribution that can be thought of as two [exponential](#exponential) distributions put back-to-back.
+####Parameters
+* _μ_: Location
+* _β_: Scale (>0)
+
+####Functions
+* `Lap(μ,β)`:  Returns a random variable (or EV in base case) from the Laplace distribution. Real number
+* `Lap(x,μ,β,f)`: Returns the value of the Laplace PDF at _x_.
+* `Lap(x,μ,β,F)`: Returns the value of the Laplace CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Logistic
+A continuous distribution that resembles the [normal](#normal) distribution in shape but has heavier tails.
+* _μ_: Location
+* _s_: Scale (>0)
+
+####Functions
+* `Logi(μ,s)`:  Returns a random variable (or EV in base case) from the Logistic distribution. Real number
+* `Logi(x,μ,s,f)`: Returns the value of the Logistic PDF at _x_.
+* `Logi(x,μ,s,F)`: Returns the value of the Logistic CDF at _x_. Pr(_X_≤_x_)
