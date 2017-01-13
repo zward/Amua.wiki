@@ -22,21 +22,21 @@ Functions will turn maroon in the formula bar.
 * `acos`: Arccosine 
 * `asin`: Arcsine
 * `atan`: Arctangent
-* `bound`: Applies ceiling and floor. Arguments: bound(_val,min,max_) Ex: `bound(3,4,5)=4`
+* `bound`: Bounds a value by a ceiling and floor. Arguments: bound(_val,min,max_) Ex: `bound(3,4,5)=4`
 * `cbrt`: Cubic root
-ceil – Nearest upper integer (ceiling)
-cos – Cosine
-cosh – Hyperbolic cosine
-exp – Euler’s number raised to the power (e^x)
-floor – Nearest lower integer
-log – natural log (base e)
-log10 – log base 10
-log2 – log base 2
-min – minimum
-max - maximum
-sin – sine
-sinh – hyperbolic sine
-sqrt – square root
-tan – tangent
-tanh – hyperbolic tangent
-signum – signum function
+* `ceil`: Nearest upper integer (ceiling)
+* `cos`: Cosine
+* `cosh`: Hyperbolic cosine
+* `exp`: Euler’s number raised to the power (e^x)
+* `floor`: Nearest lower integer
+* `log`: Natural log (base e)
+* `log10`: Log base 10
+* `log2`: Log base 2
+* `min`: Returns the minimum of two values
+* `max`: Returns the maximum of two values
+* `sin`: Sine
+* `sinh`: Hyperbolic sine
+* `sqrt`: Square root
+* `tan`: Tangent
+* `tanh`: Hyperbolic tangent
+* `signum`: Signum function (extracts the sign of a real number)
