@@ -1,5 +1,5 @@
 * [Home](https://github.com/zward/Amua/wiki/Home)
-* [Decision Trees](https://github.com/zward/Amua/wiki/Decicision-Trees)
+* [Decision Trees](https://github.com/zward/Amua/wiki/Decision-Trees)
 * [Variables](https://github.com/zward/Amua/wiki/Variables)
 * [Distributions](https://github.com/zward/Amua/wiki/Distributions)
 * [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
