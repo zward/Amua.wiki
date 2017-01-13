@@ -1,8 +1,8 @@
 ##Overview
 There are several probability distributions built-in to Amua.  Distributions can be used to model:
 * The expected value of a distribution - used in base case simulations
-* The probability density/mass of a distribution - indicated by the parameter _**f**_ 
-* The cumulative probability of a distribution - indicated by the parameter _**F**_ 
+* The probability density/mass (PDF/PMF) of a distribution - indicated by the parameter _**f**_ 
+* The cumulative probability (CDF) of a distribution - indicated by the parameter _**F**_ 
 * A random variable drawn from the distribution - used in probabilistic [sensitivity analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 
 Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The plot function tool also provides an easy way to visualize distributions.
@@ -15,6 +15,9 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
    * [Hypergeometric](#hypergeometric)
    * [Negative Binomial](#negative-binomial)
    * [Poisson](#poisson)
+   * [Zipf](#zipf)
+* [Continuous](#continuous-distributions)
+   * [Beta](#beta)
 
 ##Discrete Distributions
 ###Binomial
@@ -90,3 +93,31 @@ Used to model the number of events that occur in a fixed interval of time/space 
 * `Pois(λ)`:  Returns a random variable (or EV in base case) from the Poisson distribution. Integer in {0,1,...}
 * `Pois(k,λ,f)`: Returns the value of the Poisson  PMF at _k_. Probability mass Pr(_X_=_k_)
 * `Pois(k,λ,F)`: Returns the value of the Poisson  CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+
+***
+###Zipf
+Used to model discrete power law distributions.
+####Parameters
+* _s_: Exponent (real number >1)
+* _n_: Number of elements (Integer >1)
+
+####Functions
+* `Zipf(s,n)`:  Returns a random variable (or EV in base case) from the Zipf distribution. Integer in {1,2,...,n}
+* `Zipf(k,s,n,f)`: Returns the value of the Zipf PMF at _k_. Probability mass Pr(_X_=_k_)
+* `Zipf(k,s,n,F)`: Returns the value of the Zipf CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+
+***
+
+##Continuous Distributions
+###Beta
+A continuous distribution bounded by 0 and 1.  Often used to model probabilities.
+####Parameters
+* _a_: Shape parameter (>0)
+* _b_: Shape parameter (>0)
+
+####Functions
+* `Beta(a,b)`:  Returns a random variable (or EV in base case) from the Beta distribution. Real number in [0,1]
+* `Beta(x,a,b,f)`: Returns the value of the Beta PDF at _x_.
+* `Beta(x,a,b,F)`: Returns the value of the Beta CDF at _x_. Cumulative probability Pr(_X_≤_x_)
+
+***
