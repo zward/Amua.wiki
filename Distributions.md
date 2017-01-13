@@ -5,18 +5,21 @@ There are several probability distributions built-in to Amua.  Distributions can
 * The cumulative probability of a distribution - indicated by the parameter _**F**_ 
 * A random variable drawn from the distribution - used in probabilistic [sensitivity analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 
-Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.
+Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The plot function tool also provides an easy way to visualize distributions.
 
 ##List of Distributions
 * [Discrete](#discrete-distributions)
    * [Binomial](#binomial)
    * [Discrete Uniform](#discrete-uniform)
+   * [Geometric](#geometric)
+   * [Hypergeometric](#hypergeometric)
+   * [Negative Binomial](#negative-binomial)
+   * [Poisson](#poisson)
 
 ##Discrete Distributions
 ###Binomial
 Used to model the number of successes that occur in a fixed number of repeated trials.
 ####Parameters
-* _k_: Number of successes
 * _n_: Number of trials
 * _p_: Probability of success
 
@@ -25,14 +28,65 @@ Used to model the number of successes that occur in a fixed number of repeated t
 * `Bin(k,n,p,f)`: Returns the value of the Binomial PMF at _k_. Probability mass Pr(_X_=_k_)
 * `Bin(k,n,p,F)`: Returns the value of the Binomial CDF at _k_. Cumulative probability Pr(_X_≤_k_)
 
+***
+
 ###Discrete Uniform
 Used to model a discrete distribution where all values are equally likely.
 ####Parameters
-* _k_: Value (integer)
 * _a_: Minimum value, inclusive (integer)
 * _b_: Maximum value, inclusive (integer)
 
 ####Functions
 * `DUnif(a,b)`:  Returns a random variable (or EV in base case) from the Discrete Uniform distribution. Integer in {_a_,_a_+1,...,_b_}
 * `DUnif(k,a,b,f)`: Returns the value of the Discrete Uniform PMF at _k_. Probability mass Pr(_X_=_k_)
-* `DUnif(k,n,p,F)`: Returns the value of the Discrete Uniform CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+* `DUnif(k,a,b,F)`: Returns the value of the Discrete Uniform CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+
+***
+
+###Geometric
+Used to model the number of successes that occur before the first failure.
+####Parameters
+* _p_: Probability of success
+
+####Functions
+* `Geom(p)`:  Returns a random variable (or EV in base case) from the Geometric distribution. Integer in {0,1,...}
+* `Geom(k,p,f)`: Returns the value of the Geometric PMF at _k_. Probability mass Pr(_X_=_k_)
+* `Geom(k,p,F)`: Returns the value of the Geometric CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+
+***
+
+###Hypergeometric
+Used to model the number of successes in a fixed number of draws without replacement.
+####Parameters
+* _w_: Number of possible successes
+* _b_: Number of other possible outcomes
+* _n_: Number of draws
+
+####Functions
+* `HGeom(w,b,n)`:  Returns a random variable (or EV in base case) from the Hypergeometric distribution. Integer in {0,1,...,min(_w_,_n_)}
+* `HGeom(k,w,b,n,f)`: Returns the value of the Hypergeometric PMF at _k_. Probability mass Pr(_X_=_k_)
+* `HGeom(k,w,b,n,F)`: Returns the value of the Hypergeometric CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+
+***
+
+###Negative Binomial
+Used to model the number of successes that occur among repeated trials before a specified number of failures happen.
+####Parameters
+* _r_: Number of failures until the trials are stopped
+* _p_: Probability of success
+
+####Functions
+* `NBin(r,p)`:  Returns a random variable (or EV in base case) from the Negative Binomial distribution. Integer in {0,1,...}
+* `NBin(k,r,p,f)`: Returns the value of the Negative Binomial PMF at _k_. Probability mass Pr(_X_=_k_)
+* `NBin(k,r,p,F)`: Returns the value of the Negative Binomial CDF at _k_. Cumulative probability Pr(_X_≤_k_)
+
+***
+###Poisson
+Used to model the number of events that occur in a fixed interval of time/space with a known average rate.
+####Parameters
+* _λ_: Average number of events in the interval
+
+####Functions
+* `Pois(λ)`:  Returns a random variable (or EV in base case) from the Poisson distribution. Integer in {0,1,...}
+* `Pois(k,λ,f)`: Returns the value of the Poisson  PMF at _k_. Probability mass Pr(_X_=_k_)
+* `Pois(k,λ,F)`: Returns the value of the Poisson  CDF at _k_. Cumulative probability Pr(_X_≤_k_)
