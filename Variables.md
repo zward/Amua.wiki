@@ -6,7 +6,7 @@ Click the Add Variable button ![Add](https://github.com/zward/Amua/blob/gh-pages
 ####Editing a variable
 Double-click on a variable in the table or select a variable and click the Edit button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/edit.png) to view/edit it.  Each variable must be given a unique name.  There are also a few reserved words that cannot be used as variable names – an error message will appear if you try to use one of these.  A notes field is also provided for additional information about a variable.
 
-In the expression field you can enter mathematical formulae or statistical distributions.  The expected value of a variable expression will be used in base case model runs.  When entering an expression you can press the Enter key or click Evaluate to calculate the expected value.
+In the expression field you can enter [mathematical expressions](https://github.com/zward/Amua/wiki/Math) or probability distributions.  The expected value of a variable expression will be used in base case model runs.  When entering an expression you can press the Enter key or click Evaluate to calculate the expected value.
 
 ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/screenVar.png)
 
