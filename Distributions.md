@@ -5,7 +5,7 @@ There are several probability distributions built-in to Amua.  Distributions can
 * The cumulative probability (CDF) of a distribution - indicated by the parameter _**F**_ 
 * A random variable drawn from the distribution - used in probabilistic [sensitivity analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 
-Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The plot function tool also provides an easy way to visualize distributions.
+Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The plot function tool also provides an easy way to visualize distributions.  Distributions are largely based on the [Apache Commons Math](http://commons.apache.org/proper/commons-math/userguide/distribution.html) package, though some were coded from scratch.  Distributions with undefined/infinite expected values were not included in Amua.
 
 ##List of Distributions
 * [Discrete](#discrete-distributions)
@@ -23,6 +23,11 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
    * [Gumbel](#gumbel)
    * [Laplace](#laplace)
    * [Logistic](#logistic)
+   * [Log-Normal](#log-normal)
+   * [Normal](#normal), [Truncated Normal](#truncated-normal)
+   * [Pareto](#pareto)
+   * [Triangular](#triangular), [Triangular to Beta](#triangular-to-beta)
+   * [Uniform](#uniform)
 
 ##Discrete Distributions
 ###Binomial
@@ -175,6 +180,7 @@ A continuous distribution that can be thought of as two [exponential](#exponenti
 ***
 ###Logistic
 A continuous distribution that resembles the [normal](#normal) distribution in shape but has heavier tails.
+####Parameters
 * _μ_: Location
 * _s_: Scale (>0)
 
@@ -182,3 +188,91 @@ A continuous distribution that resembles the [normal](#normal) distribution in s
 * `Logi(μ,s)`:  Returns a random variable (or EV in base case) from the Logistic distribution. Real number
 * `Logi(x,μ,s,f)`: Returns the value of the Logistic PDF at _x_.
 * `Logi(x,μ,s,F)`: Returns the value of the Logistic CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Log-Normal
+A continuous distribution of a random variable whose logarithm follows a [normal](#normal) distribution.
+####Parameters
+* _μ_: Location
+* _σ_: Scale (>0)
+
+####Functions
+* `LogN(μ,σ)`:  Returns a random variable (or EV in base case) from the Log-Normal distribution. Real number >0
+* `LogN(x,μ,σ,f)`: Returns the value of the Log-Normal PDF at _x_.
+* `LogN(x,μ,σ,F)`: Returns the value of the Log-Normal CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Normal
+Canonical bell-shaped distribution.
+####Parameters
+* _μ_: Mean
+* _σ_: Standard deviation
+
+####Functions
+* `Norm(μ,σ)`:  Returns a random variable (or EV in base case) from the Normal distribution. Real number
+* `Norm(x,μ,σ,f)`: Returns the value of the Normal PDF at _x_.
+* `Norm(x,μ,σ,F)`: Returns the value of the Normal CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Truncated Normal
+A [normal](#normal) distribution bound by min/max values.  Values falling outside the bounds are re-distributed (normally) within the specified support to maintain the shape of the distribution.
+####Parameters
+* _μ_: Mean
+* _σ_: Standard deviation
+* _a_: Minimum value
+* _b_: Maximum value
+
+####Functions
+* `tNorm(μ,σ,a,b)`:  Returns a random variable (or EV in base case) from the Truncated Normal distribution. Real number between _a_ and _b_
+* `tNorm(x,μ,σ,a,b,f)`: Returns the value of the Truncated Normal PDF at _x_.
+* `tNorm(x,μ,σ,a,b,F)`: Returns the value of the Truncated Normal CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Pareto
+A power law probability distribution.
+####Parameters
+* _k_: Scale (>0) minimum possible value of _x_
+* _α_: Shape (>0) Pareto index
+
+####Functions
+* `Par(k,α)`:  Returns a random variable (or EV in base case) from the Pareto distribution. Positive real number
+* `Par(x,k,α,f)`: Returns the value of the Pareto PDF at _x_.
+* `Par(x,k,α,F)`: Returns the value of the Pareto CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Triangular
+A simple distribution to model the minimum, most likely, and maximum values of a random variable.
+####Parameters
+* _a_: Minimum value, inclusive (real number)
+* _b_: Maximum value, exclusive
+* _c_: Mode (most likely value)
+			
+####Functions
+* `Tri(a,b,c)`:  Returns a random variable (or EV in base case) from the Triangular distribution. Real number in [_a_,_b_)
+* `Tri(x,a,b,c,f)`: Returns the value of the Triangular PDF at _x_.
+* `Tri(x,a,b,c,F)`: Returns the value of the Triangular CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Triangular to Beta
+Converts a [Triangular](#triangular) distribution to a [Beta](#beta)-shaped distribution using the PERT method.
+####Parameters
+* _a_: Minimum value, inclusive (real number)
+* _b_: Maximum value, exclusive
+* _c_: Mode (most likely value)
+
+####Functions
+* `TriBe(a,b,c)`:  Returns a random variable (or EV in base case) from the resulting Beta-shaped distribution. Real number in [_a_,_b_)
+* `TriBe(x,a,b,c,f)`: Returns the value of the resulting Beta-shaped PDF at _x_.
+* `TriBe(x,a,b,c,F)`: Returns the value of the resulting Beta-shaped CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Uniform
+Used to model a continuous distribution where all values are equally likely.
+####Parameters
+* _a_: Minimum value, inclusive
+* _b_: Maximum value, exclusive
+
+####Functions
+* `Unif(a,b)`:  Returns a random variable (or EV in base case) from the Uniform distribution. Real number in [_a_,_b_)
+* `Unif(x,a,b,f)`: Returns the value of the Uniform PDF at _x_.
+* `Unif(x,a,b,F)`: Returns the value of the Uniform CDF at _x_. Pr(_X_≤_x_)
