@@ -11,6 +11,8 @@ Languages currently supported include:
 * Python 3
 * R
 
+![import](https://github.com/zward/Amua/blob/gh-pages/images/screenExport.png)
+
 During export, [variable](https://github.com/zward/Amua/wiki/Variables) expressions will be converted to their expected values in the resulting code - the original expressions will be retained in the comments.  Unique names will also be generated for each node during export.
 
 Please [report](https://github.com/zward/Amua/issues) any issues discovered when exporting models from Amua.
