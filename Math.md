@@ -1,0 +1,42 @@
+Core math functionality is built around the package [exp4j](http://www.objecthunter.net/exp4j/), with some additions.
+
+##Operators
+* Addition `3 + 3 = 6`
+* Subtraction `3 - 3 = 0`
+* Division `3 / 3 = 1`
+* Multiplication `3 * 3 = 9`
+* Exponentiation `3 ^ 3 = 9`
+* Modulus `3 % 3 = 0`
+* Parentheses `(3 + 3) / 3 = 2`
+* Braces `[3 + 3] / 3 = 2`
+
+##Constants
+Constants will turn maroon in the formula bar.
+* `pi` or `π`: Pi (3.141…)
+* `e`: Euler’s number (2.718…)
+* `φ`: Golden ratio (1.618…)
+
+##Functions
+Functions will turn maroon in the formula bar.
+* `abs`: Absolute value
+* `acos`: Arccosine 
+* `asin`: Arcsine
+* `atan`: Arctangent
+* `bound`: Applies ceiling and floor. Arguments: bound(_val,min,max_) Ex: `bound(3,4,5)=4`
+* `cbrt`: Cubic root
+ceil – Nearest upper integer (ceiling)
+cos – Cosine
+cosh – Hyperbolic cosine
+exp – Euler’s number raised to the power (e^x)
+floor – Nearest lower integer
+log – natural log (base e)
+log10 – log base 10
+log2 – log base 2
+min – minimum
+max - maximum
+sin – sine
+sinh – hyperbolic sine
+sqrt – square root
+tan – tangent
+tanh – hyperbolic tangent
+signum – signum function
