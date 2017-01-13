@@ -32,7 +32,7 @@ Performs a two-way sensitivity analysis of the selected variables.  For each com
 ![Two-way screen](https://github.com/zward/Amua/blob/gh-pages/images/screenTwoWay.png)
 
 ##Probabilistic
-A probabilistic sensitivity analysis (PSA) samples all model variables simultaneously (see Distributions).  Results and sampled variables can be viewed in various formats: sorted by iteration or quantile, or plotted by probability/cumulative probability distribution.  Variables can be sampled using common random numbers by setting a seed.  Sampling can also be done independently or linked across all variables (i.e. one quantile is drawn per iteration and applied to all variables).
+A probabilistic sensitivity analysis (PSA) samples all model variables simultaneously - see [Distributions](https://github.com/zward/Amua/wiki/Distributions).  Results and sampled variables can be viewed in various formats: sorted by iteration or quantile, or plotted by probability/cumulative probability distribution.  Variables can be sampled using common random numbers by setting a seed.  Sampling can also be done independently or linked across all variables (i.e. one quantile is drawn per iteration and applied to all variables).
 
 ![PSA screen](https://github.com/zward/Amua/blob/gh-pages/images/screenPSA.png)
 
