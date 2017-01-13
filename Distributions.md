@@ -28,6 +28,7 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
    * [Pareto](#pareto)
    * [Triangular](#triangular), [Triangular to Beta](#triangular-to-beta)
    * [Uniform](#uniform)
+   * [Weibull](#weibull)
 
 ##Discrete Distributions
 ###Binomial
@@ -276,3 +277,15 @@ Used to model a continuous distribution where all values are equally likely.
 * `Unif(a,b)`:  Returns a random variable (or EV in base case) from the Uniform distribution. Real number in [_a_,_b_)
 * `Unif(x,a,b,f)`: Returns the value of the Uniform PDF at _x_.
 * `Unif(x,a,b,F)`: Returns the value of the Uniform CDF at _x_. Pr(_X_≤_x_)
+
+***
+###Weibull
+Often used to model time-to-failure.
+####Parameters
+* _a_: Shape parameter (>0)
+* _b_: Scale parameter (>0)
+
+####Functions
+* `Weib(a,b)`:  Returns a random variable (or EV in base case) from the Weibull distribution. Real number >0
+* `Weib(x,a,b,f)`: Returns the value of the Weibull PDF at _x_.
+* `Weib(x,a,b,F)`: Returns the value of the Weibull CDF at _x_. Pr(_X_≤_x_)
