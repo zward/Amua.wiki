@@ -35,7 +35,7 @@ For each combination of values (a grid defined by min/max values and intervals f
 ![Two-way screen](https://github.com/zward/Amua/blob/gh-pages/images/screenTwoWay.png)
 
 ###Surface Chart
-A surface chart of model outcomes for a particular strategy is also displayed for two-way sensitivity analysis.  While a large number of intervals results in a smoother Area Chart, this can result in difficult visualizing the Surface Chart - different intervals may be needed depending on which chart you are creating.  The surface chart is based on the [Java Surface Plot](http://javasurfaceplot.sourceforge.net) package and is interactive:
+A surface chart of model outcomes for a particular strategy is also displayed for two-way sensitivity analysis.  While a large number of intervals results in a smoother area chart, this can result in difficultly visualizing the surface chart - different intervals may be needed depending on which chart you are creating.  The surface chart is based on the [Java Surface Plot](http://javasurfaceplot.sourceforge.net) package and is interactive:
 * Rotate: Mouse Click & Drag
 * Zoom: Shift Key + Mouse Click & Drag
 * Move: Control Key + Mouse Click & Drag
