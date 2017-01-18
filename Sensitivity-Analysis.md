@@ -27,9 +27,20 @@ Performs a one-way sensitivity analysis on the selected variable and identifies 
 Note:  _Currently the model performs a binary search of the parameter neighborhood to identify the intersection of strategies.  This procedure may be sensitive to the choice of search bounds (min/max values) so care should be taken if there are multiple intersections or convergence is not achieved._
 
 ##Two Way
-Performs a two-way sensitivity analysis of the selected variables.  For each combination of values (a grid defined by min/max values and intervals for each variable) the model determines which strategy is optimal to minimize/maximize the outcome of interest.
+Performs a two-way sensitivity analysis of the selected variables.  
+
+###Area Chart
+For each combination of values (a grid defined by min/max values and intervals for each variable) the model determines which strategy is optimal to minimize/maximize the outcome of interest.
 
 ![Two-way screen](https://github.com/zward/Amua/blob/gh-pages/images/screenTwoWay.png)
+
+###Surface Chart
+A surface chart of model outcomes for a particular strategy is also displayed for two-way sensitivity analysis.  While a large number of intervals results in a smoother Area Chart, this can result in difficult visualizing the Surface Chart - different intervals may be needed depending on which chart you are creating.  The surface chart is based on the [Java Surface Plot](http://javasurfaceplot.sourceforge.net) package and is interactive:
+* Rotate: Mouse Click & Drag
+* Zoom: Shift Key + Mouse Click & Drag
+* Move: Control Key + Mouse Click & Drag
+
+![Two-way screen](https://github.com/zward/Amua/blob/gh-pages/images/screenTwoWaySurface.png)
 
 ##Probabilistic
 A probabilistic sensitivity analysis (PSA) samples all model variables simultaneously - see [Distributions](https://github.com/zward/Amua/wiki/Distributions).  Results and sampled variables can be viewed in various formats: sorted by iteration or quantile, or plotted by probability/cumulative probability distribution.  Variables can be sampled using common random numbers by setting a seed.  Sampling can also be done independently or linked across all variables (i.e. one quantile is drawn per iteration and applied to all variables).
