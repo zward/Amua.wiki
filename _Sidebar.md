@@ -7,3 +7,4 @@
 * [Math](https://github.com/zward/Amua/wiki/Math)
 * [Tools](https://github.com/zward/Amua/wiki/Tools)
 * [Charts](https://github.com/zward/Amua/wiki/Charts)
+* [Referenced Libraries](https://github.com/zward/Amua/wiki/Referenced-Libraries)
