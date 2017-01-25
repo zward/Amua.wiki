@@ -5,4 +5,4 @@
 |Java Surface Plot|http://javasurfaceplot.sourceforge.net/|[GPLv2](http://www.gnu.org/licenses/gpl-2.0.html)|
 |JCommon 1.0.23|http://www.jfree.org/jcommon/|[LGPL](http://www.gnu.org/licenses/lgpl.html)|
 |JFreeChart 1.0.19|http://www.jfree.org/jfreechart/|[LGPL](http://www.gnu.org/licenses/lgpl.html)|
-|MersenneTwisterFast v16|https://cs.gmu.edu/~sean/research/mersenne/|[BSD](https://en.wikipedia.org/wiki/BSD_licenses)|
+|MersenneTwisterFast v16|https://cs.gmu.edu/~sean/research/mersenne/|[Modified BSD](https://en.wikipedia.org/wiki/BSD_licenses)|
