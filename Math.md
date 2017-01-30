@@ -5,7 +5,7 @@ Core math functionality is built around the package [exp4j](http://www.objecthun
 * Subtraction `3 - 3 = 0`
 * Division `3 / 3 = 1`
 * Multiplication `3 * 3 = 9`
-* Exponentiation `3 ^ 3 = 9`
+* Exponentiation `3 ^ 3 = 27`
 * Modulus `3 % 3 = 0`
 * Parentheses `(3 + 3) / 3 = 2`
 * Braces `[3 + 3] / 3 = 2`
