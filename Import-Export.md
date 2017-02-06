@@ -1,5 +1,5 @@
 ##Importing a Model 
-Amua can import models from TreeAge (click Model -> ![import](https://github.com/zward/Amua/blob/gh-pages/images/import.png) Import...).  Currently, support is limited to decision trees.  Any variables recognized in the model will be converted to Amua [variables](https://github.com/zward/Amua/wiki/Variables).  Other model objects such as probability [distributions](https://github.com/zward/Amua/wiki/Distributions) are not currently converted.  Find/Replace can be used to address unrecognized entries in the model.  
+Amua can import models from TreeAge (click Model -> ![import](https://github.com/zward/Amua/blob/gh-pages/images/import.png) Import...).  Currently, support is limited to decision trees.  Any variables recognized in the model will be converted to Amua [variables](https://github.com/zward/Amua/wiki/Variables).  Locally-defined variables will be given unique names and converted to global variables.  Other model objects such as probability [distributions](https://github.com/zward/Amua/wiki/Distributions) are not currently converted.  Find/Replace can be used to address unrecognized entries in the model.  
 Please [report](https://github.com/zward/Amua/issues) any issues discovered when importing models.
 
 ##Exporting a Model 
