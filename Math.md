@@ -1,6 +1,6 @@
 Core math functionality is built around the package [exp4j](http://www.objecthunter.net/exp4j/), with some additions.
 
-##Operators
+## Operators
 * Addition `3 + 3 = 6`
 * Subtraction `3 - 3 = 0`
 * Division `3 / 3 = 1`
@@ -10,13 +10,13 @@ Core math functionality is built around the package [exp4j](http://www.objecthun
 * Parentheses `(3 + 3) / 3 = 2`
 * Braces `[3 + 3] / 3 = 2`
 
-##Constants
+## Constants
 Constants will turn maroon in the formula bar.
 * `pi` or `π`: Pi (3.141…)
 * `e`: Euler’s number (2.718…)
 * `φ`: Golden ratio (1.618…)
 
-##Functions
+## Functions
 Functions will turn maroon in the formula bar.
 * `abs`: Absolute value
 * `acos`: Arccosine 
