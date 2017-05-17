@@ -1,4 +1,4 @@
-##Plot Function
+## Plot Function
 This tool allows you to visualize a function in terms of _x_.  The [math](https://github.com/zward/Amua/wiki/Math) expression entered must be in terms of _x_ for the function to be evaluated.   Model [variables](https://github.com/zward/Amua/wiki/Variables) and [distributions](https://github.com/zward/Amua/wiki/Distributions) can also be used in the function expression.  Press the Enter key or click Plot to plot the function.  You can change the min/max of the domain and number of intervals at which the function is evaluated. 
 
 ![Plot1](https://github.com/zward/Amua/blob/gh-pages/images/screenPlotFx1.png) 
