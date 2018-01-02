@@ -2,6 +2,7 @@
 * [Decision Trees](https://github.com/zward/Amua/wiki/Decision-Trees)
 * [Variables](https://github.com/zward/Amua/wiki/Variables)
 * [Distributions](https://github.com/zward/Amua/wiki/Distributions)
+* [Tables](https://github.com/zward/Amua/wiki/Tables)
 * [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 * [Import/Export](https://github.com/zward/Amua/wiki/Import-Export)
 * [Math](https://github.com/zward/Amua/wiki/Math)
