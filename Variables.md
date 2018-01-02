@@ -1,7 +1,7 @@
-Variables can be defined to make it easier to update parameter values or to account for uncertainty in model inputs.  Variables must be defined in order to run [sensitivity analyses](https://github.com/zward/Amua/wiki/Sensitivity-Analysis).  A table of model variables is displayed in the workspace sidebar.
+Variables can be defined to make it easier to update parameter values or to account for uncertainty in model inputs.  Variables must be defined in order to run [sensitivity analyses](https://github.com/zward/Amua/wiki/Sensitivity-Analysis).  A list of model variables is displayed in the workspace sidebar.
 
 #### Adding a variable 
-Click the Add Variable button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/add.png) on the sidebar to define a new variable.  
+Click the Add Variable button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/add.png) on the Variable sidebar to define a new variable.  
 
 #### Editing a variable
 Double-click on a variable in the table or select a variable and click the Edit button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/edit.png) to view/edit it.  Each variable must be given a unique name.  There are also a few reserved words that cannot be used as variable names – an error message will appear if you try to use one of these.  A notes field is also provided for additional information about a variable.
