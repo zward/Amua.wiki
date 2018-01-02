@@ -16,6 +16,7 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
    * [Negative Binomial](#negative-binomial)
    * [Poisson](#poisson)
    * [Zipf](#zipf)
+   * [Empirical](#empirical)
 * [Continuous](#continuous-distributions)
    * [Beta](#beta)
    * [Exponential](#exponential)
@@ -116,6 +117,18 @@ Used to model discrete power law distributions.
 * `Zipf(s,n)`:  Returns a random variable (or EV in base case) from the Zipf distribution. Integer in {1,2,...,n}
 * `Zipf(k,s,n,f)`: Returns the value of the Zipf PMF at _k_. Pr(_X_=_k_)
 * `Zipf(k,s,n,F)`: Returns the value of the Zipf CDF at _k_. Pr(_X_≤_k_)
+
+***
+
+### Empirical
+A user-defined empirical distribution can be defined in a table.  See [distribution tables](https://github.com/zward/Amua/wiki/Tables#distribution).
+#### Parameters
+* _n_: Table column (1,2,3,...)
+
+#### Functions
+* _tableName_`(n)`:  Returns a random variable (EV in base case) from the user-defined distribution.
+* _tableName_`(k,n,f)`: Returns the value of the user-defined PMF at _k_. Pr(_X_=_k_)
+* _tableName_`(k,n,F)`: Returns the value of the user-defined CDF at _k_. Pr(_X_≤_k_)
 
 ***
 
