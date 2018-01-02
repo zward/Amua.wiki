@@ -1,29 +1,37 @@
 Tables can be defined to allow models to lookup a specific value or draw from an empirical distribution. A list of defined tables is displayed in the workspace sidebar, as well as key properties such as the table type and size.
 
-##Add/Remove Table
-
+## Add/Remove Table
 #### Adding a table 
 Click the Add Table button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/add.png) on the Table sidebar to define a new table.  
-
 #### Deleting a table
 Select the table in the list and click the Delete button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/delete.png).
-
 #### Editing a table
 Double-click on a table in the list or select a table and click the Edit button ![Edit](https://github.com/zward/Amua/blob/gh-pages/images/edit.png) to view/edit it.  Each table must be given a unique name.  There are also a few reserved words that cannot be used as table names – an error message will appear if you try to use one of these.  A notes field is also provided for additional information about a table.
 
-##Entering Table Data
+## Entering Table Data
 Table data can be entered manually or imported.
-####Manual
+#### Manual
 The table dimensions must be specified by adding/removing rows and columns using the '+'/'-' buttons.  When adding a column you will be prompted to enter a column name.  You can then type in the table values.
-####Import
+#### Import
 Click the Import button ![Import](https://github.com/zward/Amua/blob/gh-pages/images/import.png) and select the .csv file to import.  The table will automatically be resized to fit the imported data.  The first row in the file will be used as table headers.
-####Paste
-First select the table to copy in a spreadsheet (such as Excel), then click the Clipboard icon to paste the selected data in an Amua table.  The first row of data will be used as table headers.
+#### Paste
+First select the table to copy in a spreadsheet (such as Excel), then click the Clipboard icon ![Paste](https://github.com/zward/Amua/blob/gh-pages/images/clipboard_16.png) to paste the selected data in an Amua table.  The first row of data will be used as table headers.
 
+## Table Types
+#### Lookup
+A lookup table returns the value that corresponds to a particular index.  The first column in a lookup table contains the table indices, and one or more columns of lookup values can be defined.  There are 4 lookup methods:
+* Exact: Returns the value associated with the exact index.  If the exact index is not found the table returns `NaN`.
+* Interpolate (Unbounded): Returns a value that is linearly interpolated between indices.  If the supplied index is outside the range of index values (i.e. less than the smallest or larger than the greatest) the value is extrapolated outside the bounds.
+* Interpolate (Bounded): Returns a value that is linearly interpolated between indices.  If the supplied index is outside the range of index values then the returned value will be truncated at the min/max bound.
+* Truncate: Returns a value that is truncated (i.e. floor) for the index.  If the supplied index is below the minimum index the table returns `NaN`.
+#### Distribution
+A distribution table allows the user to enter an empirical probability distribution.  The first column in a distribution table contains the probability of each entry, and one or more columns of distribution values can be defined.  The expected value of the selected column is calculated when you click 'Evaluate'.  Probabilities must sum to 1.0.
 
-
-#### Using a table
-Simply type the variable name in the relevant field on the canvas to attach a variable to a node in the model.  Variables will turn blue in the formula bar.  Multiple variables can be used in a field, and you can mix distributions, variables, and math expressions.  Variables can also be used when defining other variables, allowing for hierarchical models to easily be defined.
-
+## Using a Table
+Tables can be referenced directly in a model field or used in variable.
+#### Lookup Table
+To get a value from a lookup table type the table name followed by comma-separated braces containing the lookup index and column number: `[index,column]`.  Tables are 0-indexed, so the first column of values is 1 (since the indices are in column 0).  Lookup tables will turn orange in the formula bar.
+#### Distribution Table
+To return a value from an empirical distribution type the table name followed by parentheses specifying the column of values from which to sample/return the expected value.  The first column of values is 1.  Distribution tables will turn green in the formula bar.  The PMF/CDF of the empirical distribution can also be evaluated - hover over the tablename in the formula bar for details.
 #### Show use
-Click the Show Use button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/showUse.png) to highlight occurrences of the selected variable in the model.  (Click the Clear button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) to remove highlighting.)
+Click the Show Use button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/showUse.png) to highlight occurrences of the selected table in the model.  (Click the Clear button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) to remove highlighting.)
