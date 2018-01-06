@@ -14,13 +14,13 @@ Core math functionality is built around the package [exp4j](http://www.objecthun
 True=1; False=0
 * Equal to `3 == 3` returns True
 * Not equal to `3 != 3` returns False
-* Less than '3 < 4' returns True
-* Greater than '3 > 4' returns False
-* Less than or equal to '3 <= 3' returns True
-* Greater than or equal to '3 >= 3' returns True
-* And '(3 > 4) & (3 > 2)` returns False
-* Or '(3 > 4) | (3 > 2)' returns True
-* Exclusive Or '(2 > 1) ^| (3 > 2)' returns False
+* Less than `3 < 4` returns True
+* Greater than `3 > 4` returns False
+* Less than or equal to `3 <= 3` returns True
+* Greater than or equal to `3 >= 3` returns True
+* And `(3 > 4) & (3 > 2)` returns False
+* Or `(3 > 4) | (3 > 2)` returns True
+* Exclusive Or `(2 > 1) ^| (3 > 2)` returns False
 
 ## Constants
 Constants will turn maroon in the formula bar.
