@@ -41,7 +41,7 @@ Functions will turn maroon in the formula bar.
 * `cosh`: Hyperbolic cosine
 * `exp`: Euler’s number raised to the power (e^x)
 * `floor`: Nearest lower integer
-* `if`: if(<expr>,True,False)
+* `if`: if(Expression,True,False)
 * `log`: Natural log (base e)
 * `log10`: Log base 10
 * `log2`: Log base 2
