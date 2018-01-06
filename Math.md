@@ -10,6 +10,18 @@ Core math functionality is built around the package [exp4j](http://www.objecthun
 * Parentheses `(3 + 3) / 3 = 2`
 * Braces `[3 + 3] / 3 = 2`
 
+## Logical Operators
+True=1; False=0
+* Equal to `3 == 3` returns True
+* Not equal to `3 != 3` returns False
+* Less than '3 < 4' returns True
+* Greater than '3 > 4' returns False
+* Less than or equal to '3 <= 3' returns True
+* Greater than or equal to '3 >= 3' returns True
+* And '(3 > 4) & (3 > 2)` returns False
+* Or '(3 > 4) | (3 > 2)' returns True
+* Exclusive Or '(2 > 1) ^| (3 > 2)' returns False
+
 ## Constants
 Constants will turn maroon in the formula bar.
 * `pi` or `π`: Pi (3.141…)
@@ -29,6 +41,7 @@ Functions will turn maroon in the formula bar.
 * `cosh`: Hyperbolic cosine
 * `exp`: Euler’s number raised to the power (e^x)
 * `floor`: Nearest lower integer
+* `if`: if(<expr>,True,False)
 * `log`: Natural log (base e)
 * `log10`: Log base 10
 * `log2`: Log base 2
