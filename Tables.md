@@ -33,6 +33,7 @@ Tables can be referenced directly in a model field or used in variable.
 To get a value from a lookup table type the table name followed by comma-separated braces containing the lookup index and column number: `[index,column]`.  Tables are 0-indexed, so the first column of values is 1 (since the indices are in column 0).  Or you can enter the column name using single or double quotes: `[index,"ColumnName"]` or `[index,'ColumnName']`.
 Lookup tables will turn orange in the formula bar.
 #### Distribution Table
-To return a value from an empirical distribution type the table name followed by parentheses specifying the column of values from which to sample/return the expected value.  The first column of values is 1.  Distribution tables will turn green in the formula bar.  The PMF/CDF of the empirical distribution can also be evaluated - hover over the tablename in the formula bar for details.
+To return a value from an empirical distribution type the table name followed by parentheses specifying the column index of values from which to sample/return the expected value.  The first column of values is 1.  Or you can enter the column name using single or double quotes.
+Distribution tables will turn green in the formula bar.  The PMF/CDF of the empirical distribution can also be evaluated - hover over the tablename in the formula bar for details.
 #### Show use
 Click the Show Use button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/showUse.png) to highlight occurrences of the selected table in the model.  (Click the Clear button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) to remove highlighting.)
