@@ -1,4 +1,4 @@
-Core math functionality is built around the package [exp4j](http://www.objecthunter.net/exp4j/), with some additions.
+Core math functionality is built around the package [exp4j](http://www.objecthunter.net/exp4j/), with added custom operators and functions.
 
 ## Operators
 * Addition `3 + 3 = 6`
