@@ -9,6 +9,7 @@ Core math functionality is built around the package [exp4j](http://www.objecthun
 * Modulus `3 % 3 = 0`
 * Parentheses `(3 + 3) / 3 = 2`
 * Braces `[3 + 3] / 3 = 2`
+* Factorial `3! = 6`
 
 ## Logical Operators
 True=1; False=0
