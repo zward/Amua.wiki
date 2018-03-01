@@ -21,9 +21,20 @@ First select the table to copy in a spreadsheet (such as Excel), then click the 
 #### Lookup
 A lookup table returns the value that corresponds to a particular index.  The first column in a lookup table contains the table indices, and one or more columns of lookup values can be defined.  Index values must be unique and in ascending order. There are 4 lookup methods:
 * Exact: Returns the value associated with the exact index.  If the exact index is not found the table returns `NaN`.
-* Interpolate (Unbounded): Returns a value that is linearly interpolated between indices.  If the supplied index is outside the range of index values (i.e. less than the smallest or larger than the greatest) the value is extrapolated outside the bounds.
-* Interpolate (Bounded): Returns a value that is linearly interpolated between indices.  If the supplied index is outside the range of index values then the returned value will be truncated at the min/max bound.
 * Truncate: Returns a value that is truncated (i.e. floor) for the index.  If the supplied index is below the minimum index the table returns `NaN`.
+* Interpolate : Returns a value that is interpolated between indices.  The following interpolation options are available:
+  * Linear: Linear interpolation between indices
+  * Cubic Splines: Fits piecewise cubic polynomials between indices.  The following boundary conditions are available:
+    * Natural: Second derivative equals 0 at each boundary
+    * Clamped: First derivative equals 0 at each boundary
+    * Not-a-knot: Third derivative is continuous at knots 1 and n-1
+    * Periodic: First and second derivatives are equal at knots 0 and n
+  * Extrapolate: Option to extrapolate for supplied indices below/above the table indices
+    * No: Returned value is truncated at the min/max value in the table
+    * Yes: Table is extrapolated
+    * Left only: Table is extrapolated to the left only
+    * Right only: Table is extrapolated to the right only
+
 #### Distribution
 A distribution table allows the user to enter an empirical probability distribution.  The first column in a distribution table contains the probability of each entry, and one or more columns of distribution values can be defined.  The expected value of the selected column is calculated when you click 'Evaluate'.  Probabilities must sum to 1.0.
 
