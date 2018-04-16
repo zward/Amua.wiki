@@ -1,5 +1,5 @@
 ## Overview
-There are several probability distributions built-in to Amua.  Distributions can be used to model:
+Many common probability distributions are built-in to Amua.  Distributions can be used to model:
 * The expected value of a distribution - used in base case simulations
 * The probability density/mass (PDF/PMF) of a distribution - indicated by the parameter _**f**_ 
 * The cumulative probability (CDF) of a distribution - indicated by the parameter _**F**_ 
