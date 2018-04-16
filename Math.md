@@ -1,5 +1,3 @@
-Core math functionality is built around the package [exp4j](http://www.objecthunter.net/exp4j/), with added custom operators and functions.
-
 ## Operators
 * Addition `3 + 3 = 6`
 * Subtraction `3 - 3 = 0`
@@ -25,9 +23,9 @@ True=1; False=0
 
 ## Constants
 Constants will turn maroon in the formula bar.
-* `pi` or `π`: Pi (3.141…)
-* `e`: Euler’s number (2.718…)
-* `φ`: Golden ratio (1.618…)
+* `e`: Euler's number (`2.718281828459045`). The `double` value that is closer than any other to `e`, the base of the natural logarithms
+* `inf`: Infinity (`∞`). A constant holding the positive infinity of type `double`
+* `pi` or `π`: Pi (`3.141592653589793`). The `double` value that is closer than any other to `π`, the ratio of the circumference of a circle to its diameter
 
 ## Functions
 Functions will turn maroon in the formula bar.
