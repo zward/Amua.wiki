@@ -3,6 +3,7 @@ There are several probability distributions built-in to Amua.  Distributions can
 * The expected value of a distribution - used in base case simulations
 * The probability density/mass (PDF/PMF) of a distribution - indicated by the parameter _**f**_ 
 * The cumulative probability (CDF) of a distribution - indicated by the parameter _**F**_ 
+* The quantile (inverse CDF) of a distribution - indicated by the parameter _**Q**_
 * A random variable drawn from the distribution - used in probabilistic [sensitivity analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 
 Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The [plot function](https://github.com/zward/Amua/wiki/Tools#plot-function) tool also provides an easy way to visualize distributions.  Distributions are largely based on the [Apache Commons Math](http://commons.apache.org/proper/commons-math/userguide/distribution.html) package, though some were coded from scratch.  Distributions with undefined/infinite expected values were not included in Amua.
