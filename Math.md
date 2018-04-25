@@ -28,6 +28,7 @@ Constants will turn maroon in the formula bar.
 * `pi` or `π`: Pi (`3.141592653589793`). The `double` value that is closer than any other to `π`, the ratio of the circumference of a circle to its diameter
 
 ## Functions
+Most functions can be applied element-wise to matrices.  Check each function for details on accepted arguments.
 Functions will turn maroon in the formula bar.
 * `abs`: Absolute value
 * `acos`: Arccosine 
