@@ -10,7 +10,6 @@
 * Factorial `3! = 6`
 
 ## Logical Operators
-True=1; False=0
 * Equal to `3 == 3` returns True
 * Not equal to `3 != 3` returns False
 * Less than `3 < 4` returns True
