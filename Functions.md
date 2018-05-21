@@ -36,3 +36,15 @@ The following functions are available.  Most functions can be applied element-wi
 |`tan`   |Tangent|`tan(x)`: Returns the tangent of `x`|Real number|Yes|
 |`tanh`   |Hyperbolic Tangent|`tanh(x)`: Returns the hyperbolic tangent of `x`|Real number|Yes|
 |`signum`   |Signum Function|`signum(x)`: Returns the sign of `x` (returns `-1` or `1`)|Real number|Yes|
+
+The following summary functions are also available.
+
+|Function |Name  |Description       |Arguments|Accepts Matrix|
+|:-------:|------|------------------|---------|--------------|
+|`mean`    |Mean|`mean(x_1, x_2, ..., x_n)`: Returns the mean of all arguments|`x_1` to `x_n`: Real numbers|Yes|
+|`product` |Product|`product(x_1, x_2, ..., x_n)`: Returns the product of all arguments|`x_1` to `x_n`: Real numbers|Yes|
+|`quantile` |Quantile|`quantile,(q, x_1, x_2, ..., x_n)`: Returns the quantile `q` of all arguments|`q`: Quantile to evaluate. Real number (or row vector of real numbers) in `[0,1]`<br> `x_1` to `x_n`: Real numbers|Yes|
+|`sd`    |Standard Deviation|`sd(x_1, x_2, ..., x_n)`: Returns the standard deviation of all arguments|`x_1` to `x_n`: Real numbers|Yes|
+|`sum`    |Sum|`sum(x_1, x_2, ..., x_n)`: Returns the sum of all arguments|`x_1` to `x_n`: Real numbers|Yes|
+|`var`    |Variance|`var(x_1, x_2, ..., x_n)`: Returns the variance of all arguments|`x_1` to `x_n`: Real numbers|Yes|
+
