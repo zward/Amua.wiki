@@ -7,6 +7,7 @@ Parentheses may be used to define the order of operations in an expression.  For
 
 ## Real Number Operators
 The following operators can be used for any 2 real numbers.
+
 |Operator|Description|Example|
 |:------:|-----------|-------|
 |`+`     |Addition|`3 + 3 = 6`|
