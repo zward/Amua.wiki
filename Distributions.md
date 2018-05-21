@@ -1,6 +1,6 @@
 ## Overview
 Many common probability distributions are built-in to Amua.  Distributions can be used to model:
-* A random variable drawn from the distribution - used in probabilistic [sensitivity analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
+* A random variable drawn from the distribution - indicated by the argument _**~**_
 * The expected value of a distribution - indicated by the argument _**E**_
 * The variance of a distribution - indicated by the argument _**V**_
 * The probability density/mass (PDF/PMF) of a distribution - indicated by the argument _**f**_ 
@@ -9,6 +9,18 @@ Many common probability distributions are built-in to Amua.  Distributions can b
 
 
 Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The [plot function](https://github.com/zward/Amua/wiki/Tools#plot-function) tool also provides an easy way to visualize distributions. 
+
+|Distribution|Name|Description|Parameters|Support|
+|:----------:|----|-----------|----------|-------|
+|`Bern`      |Bernoulli|The probability distribution of a single Boolean-valued outcome|`p`: Probability of success|Integers in `{0,1}`|
+|`Bin`       |Binomial|Used to model the number of successes that occur in a fixed number of repeated trials|`n`: Number of trials (Integer `>0`)<br> `p`: Probability of success|Integers in `{0,1,...,n}`|
+|`Cat`       |Categorical|A discrete probability distribution of a random variable that can take on one of `n` possible values|`p`: Row vector of size `n`containing event probabilities (real numbers in `[0,1]`) that sum to `1.0`|Integers in `{0,1,...n-1}`|
+|`DUnif`     |Discrete Uniform|Used to model a discrete distribution where all values are equally likely|`a`: Minimum value, inclusive (integer)<br> `b`: Maximum value, inclusive (integer)|Integers in `{a,a+1,...,b}`|
+|`Geom`      |Geometric|Used to model the number of successes that occur before the first failure|`p`: Probability of success|Integers in `{0,1,...}`|
+|`HGeom`     |Hypergeometric|Used to model the number of successes in a fixed number of draws without replacement|`w`: Number of possible successes (Integer `>0`)<br> `b`: Number of other possible outcomes (Integer `>0`)<br> `n`: Number of draws (Integer `>0`)|Integers in `{0,1,...,min(w,n)}`|
+|`NBin`      |Negative Binomial|Used to model the number of successes that occur among repeated trials before a specified number of failures happen|`r`:  Number of failures until the trials are stopped (Integer `≥0`)<br> `p`: Probability of success|Integers in `{0,1,...}`|
+|`Pois`      |Poisson|Used to model the number of events that occur in a fixed interval of time/space with a known average rate|`λ`: Average number of events in the interval (`>0`)|Integers in `{0,1,...}`|
+|`Zipf`      |Zipf|Used to model discrete power law distributions|`s`: Exponent (real number `>0`)<br> `n`: Number of elements (integer `≥1`)|Integers in `{1,2,...,n}`|
 
 ## List of Distributions
 * [Discrete](#discrete-distributions)
