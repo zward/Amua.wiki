@@ -1,6 +1,12 @@
 ## Functions
-Most functions can be applied element-wise to matrices.  Check each function for details on accepted arguments.
-Functions will turn maroon in the formula bar.
+The following functions are available.  Most functions can be applied element-wise to matrices.  Check each function for details on accepted arguments.  Functions will turn maroon in the formula bar.
+
+|Function |Name  |Description              |Arguments|Accepts Matrix|
+|:-------:|------|-------------------------|---------|--------------|
+|`abs`    |Absolute Value|`abs(x)`: Returns the absolute value of `x`|Real number|Yes|
+|`acos`   |Arccosine|`acos(x)`: Returns the arccosine of `x`|Real number in `[-1,1]`|Yes|
+|`asin`   |Arcsine|`acos(x)`: Returns the arcsine of `x`|Real number in `[-1,1]`|Yes|
+
 * `abs`: Absolute value
 * `acos`: Arccosine 
 * `asin`: Arcsine
