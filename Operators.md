@@ -12,8 +12,8 @@ The following operators can be used for any 2 real numbers.
 |:------:|-----------|-------|
 |`+`     |Addition|`3 + 3 = 6`|
 |`-`     |Subtraction|`3 - 3 = 0`|
-|`/`     |Division|`3 / 3 = 1`|
 |`*`     |Multiplication|`3 * 3 = 9`|
+|`/`     |Division|`3 / 3 = 1`|
 |`^`     |Exponentiation|`3 ^ 3 = 27`|
 |`%`     |Modulus|`6 % 3 = 0`|
 
@@ -43,9 +43,11 @@ Matrix operations can be performed on 2 matrices that are conformable, or on a m
 |`-`     |Subtraction|Real number - Matrix|`2 - [3 , 2] = [-1 , 0]`|
 |        |        |Matrix - Real number|`[3 , 2] - 2 = [1 , 0]`
 |        |        |Matrix - Matrix     |`[1 , 2] - [3 , 4] = [-2 , -2]`|
-|`/`     |Division|`3 / 3 = 1`|
-|`*`     |Multiplication|`3 * 3 = 9`|
-|`^`     |Exponentiation|`3 ^ 3 = 27`|
-|`%`     |Modulus|`6 % 3 = 0`|
+|`*`     |Multiplication|Real number * Matrix|`2 * [3 , 2] = [6 , 4]`|
+|        |              |Matrix * Real Number|`[3 , 2] * 2 = [6 , 4]`|
+|        |              |Matrix * Matrix     |`[3 , 2] * tp([1 , 4]) = 11`|
+|`/`     |Division|Matrix / Real Number|`[6 , 4] / 2 = [3 , 2]`|
+|`^`     |Exponentiation|Matrix ^ Positive Integer *n* (multiplies a matrix by itself *n* times)|`[[0.3 , 0.7] , [0.1 , 0.9]] ^ 10 = [[0.125 , 0.875] , [0.125 , 0.875]]`|
+|`%`     |Modulus|Matrix % Real Number|`[8 , 6] % 4 = [0 , 2]`|
 
 
