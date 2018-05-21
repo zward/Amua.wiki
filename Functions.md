@@ -10,7 +10,9 @@ The following functions are available.  Most functions can be applied element-wi
 |`bound`  |Bounded Value|`bound(x,a,b)`: Bounds `x` to be in `[a,b]`|`x`: Real number<br> `a`: Lower bound (inclusive), real number<br>	`b`: Upper bound (inclusive), real number|Yes|
 |`cbrt`   |Cube Root|`cbrt(x)`: Returns the cube root of `x`|Real number|Yes|
 |`ceil`   |Ceiling|`ceil(x)`: Returns the nearest integer above `x`|Real number|Yes|
-|`choose` |Binomial Coefficient|`choose(n,k)`: Returns the Binomial Coefficient `n` choose `k`|`n`: Integer<br> `k`: Integer|No|
+|`choose` |Binomial Coefficient|`choose(n,k)`: Returns the Binomial Coefficient  <a href="https://www.codecogs.com/eqnedit.php?latex=\binom{n}{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\binom{n}{k}" title="\binom{n}{k}" /></a>|`n`: Integer<br> `k`: Integer|No|
+|`cos`   |Cosine|`cos(x)`: Returns the cosine of `x`|Real number|Yes|
+|`cosh`   |Hyperbolic Cosine|`cosh(x)`: Returns the hyperbolic cosine of `x`|Real number|Yes|
 
 * `abs`: Absolute value
 * `acos`: Arccosine 
