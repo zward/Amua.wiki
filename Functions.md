@@ -1,0 +1,26 @@
+## Functions
+Most functions can be applied element-wise to matrices.  Check each function for details on accepted arguments.
+Functions will turn maroon in the formula bar.
+* `abs`: Absolute value
+* `acos`: Arccosine 
+* `asin`: Arcsine
+* `atan`: Arctangent
+* `bound`: Bounds a value by a ceiling and floor. Arguments: bound(_val,min,max_) Ex: `bound(3,4,5)=4`
+* `cbrt`: Cubic root
+* `ceil`: Nearest upper integer (ceiling)
+* `cos`: Cosine
+* `cosh`: Hyperbolic cosine
+* `exp`: Euler’s number raised to the power (e^x)
+* `floor`: Nearest lower integer
+* `if`: if(Expression,True,False)
+* `log`: Natural log (base e)
+* `log10`: Log base 10
+* `log2`: Log base 2
+* `min`: Returns the minimum of two values
+* `max`: Returns the maximum of two values
+* `sin`: Sine
+* `sinh`: Hyperbolic sine
+* `sqrt`: Square root
+* `tan`: Tangent
+* `tanh`: Hyperbolic tangent
+* `signum`: Signum function (extracts the sign of a real number)
