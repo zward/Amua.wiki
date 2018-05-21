@@ -13,27 +13,8 @@ The following functions are available.  Most functions can be applied element-wi
 |`choose` |Binomial Coefficient|`choose(n,k)`: Returns the Binomial Coefficient  <a href="https://www.codecogs.com/eqnedit.php?latex=\binom{n}{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\binom{n}{k}" title="\binom{n}{k}" /></a>|`n`: Integer<br> `k`: Integer|No|
 |`cos`   |Cosine|`cos(x)`: Returns the cosine of `x`|Real number|Yes|
 |`cosh`   |Hyperbolic Cosine|`cosh(x)`: Returns the hyperbolic cosine of `x`|Real number|Yes|
-
-* `abs`: Absolute value
-* `acos`: Arccosine 
-* `asin`: Arcsine
-* `atan`: Arctangent
-* `bound`: Bounds a value by a ceiling and floor. Arguments: bound(_val,min,max_) Ex: `bound(3,4,5)=4`
-* `cbrt`: Cubic root
-* `ceil`: Nearest upper integer (ceiling)
-* `cos`: Cosine
-* `cosh`: Hyperbolic cosine
-* `exp`: Euler’s number raised to the power (e^x)
-* `floor`: Nearest lower integer
-* `if`: if(Expression,True,False)
-* `log`: Natural log (base e)
-* `log10`: Log base 10
-* `log2`: Log base 2
-* `min`: Returns the minimum of two values
-* `max`: Returns the maximum of two values
-* `sin`: Sine
-* `sinh`: Hyperbolic sine
-* `sqrt`: Square root
-* `tan`: Tangent
-* `tanh`: Hyperbolic tangent
-* `signum`: Signum function (extracts the sign of a real number)
+|`erf`   |Error Function|`erf(x)`: Returns the error function evaluated at `x`|Real number|Yes|
+|`exp`   |Exponential Function|`exp(x)`: Returns Euler's number `e` raised to the power of `x`|Real number|Yes|
+|`fact`  |Factorial|`fact(n)`: Returns n! (the factorial of `n`)|Integer `≥0`|No|
+|`floor`   |Floor|`floor(x)`: Returns the nearest integer below `x`|Real number|Yes|
+|`gamma`   |Gamma Function|`gamma(x)`: Returns the gamma function evaluated at `x`|Real number `>0`|Yes|
