@@ -7,6 +7,7 @@
 * [Math](https://github.com/zward/Amua/wiki/Math)
     * [Operators](https://github.com/zward/Amua/wiki/Operators)
     * [Functions](https://github.com/zward/Amua/wiki/Functions)
+    * [Matrix Functions](https://github.com/zward/Amua/wiki/Matrix-Functions)
     * [Distributions](https://github.com/zward/Amua/wiki/Distributions)
     * [Constants](https://github.com/zward/Amua/wiki/Constants)
 * [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
