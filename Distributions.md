@@ -39,6 +39,7 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
 |`HalfCauchy`|Half-Cauchy|Positive Half-Cauchy. *Note*: Mean and variance are undefined|`γ`: Scale parameter `>0`|Real numbers `>0`|
 |`HalfNorm`|Half-Normal|Positive Half-Normal|`σ`: Standard deviation `>0`|Real numbers `>0`|
 |`Laplace` |Laplace    |A continuous distribution that can be thought of as two Exponential distributions put back-to-back|`μ`: Location<br> `b`: Scale `>0`|Real numbers|
+|`Logistic`|Logistic|A continuous distribution that resembles the Normal distribution in shape but has heavier tails|`μ`: Location<br> `s`: Scale `>0`|Real numbers|
 
 ## List of Distributions
 * [Discrete](#discrete-distributions)
