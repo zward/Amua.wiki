@@ -1,4 +1,12 @@
-## Operators
+Operators may be applied differently to different Numeric types (e.g. real number vs matrix).
+Parentheses may be used to define the order of operations.  For example `(3+3)/3=2`.
+The following types of operators are available:
+* Real Number Operators
+* Logical Operators
+* Matrix Operators
+
+
+## Real Number Operators
 * Addition `3 + 3 = 6`
 * Subtraction `3 - 3 = 0`
 * Division `3 / 3 = 1`
@@ -6,8 +14,7 @@
 * Exponentiation `3 ^ 3 = 27`
 * Modulus `3 % 3 = 0`
 * Parentheses `(3 + 3) / 3 = 2`
-* Braces `[3 + 3] / 3 = 2`
-* Factorial `3! = 6`
+
 
 ## Logical Operators
 * Equal to `3 == 3` returns True
