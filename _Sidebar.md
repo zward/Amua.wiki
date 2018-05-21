@@ -8,6 +8,7 @@
     * [Operators](https://github.com/zward/Amua/wiki/Operators)
     * [Functions](https://github.com/zward/Amua/wiki/Functions)
     * [Distributions](https://github.com/zward/Amua/wiki/Distributions)
+    * [Constants](https://github.com/zward/Amua/wiki/Constants)
 * [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 * [Import/Export](https://github.com/zward/Amua/wiki/Import-Export)
 * [Tools](https://github.com/zward/Amua/wiki/Tools)
