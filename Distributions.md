@@ -27,6 +27,19 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
 |`Pois`      |Poisson|Used to model the number of events that occur in a fixed interval of time/space with a known average rate|`λ`: Average number of events in the interval (`>0`)|Integers in `{0,1,...}`|
 |`Zipf`      |Zipf|Used to model discrete power law distributions|`s`: Exponent (real number `>0`)<br> `n`: Number of elements (integer `≥1`)|Integers in `{1,2,...,n}`|
 
+## Continuous
+|Distribution|Name|Description|Parameters|Support|
+|:----------:|----|-----------|----------|-------|
+|`Beta`      |Beta|A continuous distribution bounded by `0` and `1`. Often used to model probabilities |`a`: Shape parameter `>0`<br> `b`: Shape parameter `>0`|Real numbers in `[0,1]`|
+|`Cauchy`    |Cauchy|A bell-shaped distribution with heavy tails. *Note*: Mean and variance are undefined|`x_0`: Location parameter<br> `γ`: Scale parameter `>0`|Real numbers|
+|`ChiSq`     |Chi-Square|Distribution of the sum of squares of `k` independent standard normal variables|`k`: Degrees of freedom (Integer `>0`)|Real numbers `≥0`|
+|`Expo`      |Exponential|Used to model the time between events with a constant average rate|`λ`: Average rate of events `>0`|Real numbers `>0`|
+|`Gamma`     |Gamma|A continuous distribution that yields positive real numbers|`k`: Shape `>0`<br> `θ`: Scale `>0`|Real numbers `>0`|
+|`Gumbel`    |Gumbel|Used to model the distribution of the extrema (max/min) of a number of samples of various distributions|`μ`: Location<br> `β`: Scale `>0`|Real numbers|
+|`HalfCauchy`|Half-Cauchy|Positive Half-Cauchy. *Note*: Mean and variance are undefined|`γ`: Scale parameter `>0`|Real numbers `>0`|
+|`HalfNorm`|Half-Normal|Positive Half-Normal|`σ`: Standard deviation `>0`|Real numbers `>0`|
+|`Laplace` |Laplace    |A continuous distribution that can be thought of as two Exponential distributions put back-to-back|`μ`: Location<br> `b`: Scale `>0`|Real numbers|
+
 ## List of Distributions
 * [Discrete](#discrete-distributions)
    * [Binomial](#binomial)
