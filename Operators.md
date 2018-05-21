@@ -3,17 +3,18 @@ The following types of operators are available:
 * [Logical Operators](#logical-operators)
 * [Matrix Operators](#matrix-operators)
 
-Parentheses may be used to define the order of operations in an expression.  For example `(3+3)/3=2`, while `3+3/3=4`.
+Parentheses may be used to define the order of operations in an expression.  For example `(3 + 3) / 3 = 2`, while `3 + 3 / 3 = 4`.
 
 ## Real Number Operators
-The following operators can be used for any 2 real numbers:
-* Addition `3 + 3 = 6`
-* Subtraction `3 - 3 = 0`
-* Division `3 / 3 = 1`
-* Multiplication `3 * 3 = 9`
-* Exponentiation `3 ^ 3 = 27`
-* Modulus `3 % 3 = 0`
-* Parentheses `(3 + 3) / 3 = 2`
+The following operators can be used for any 2 real numbers.
+|Operator|Description|Example|
+|:------:|-----------|-------|
+|`+`     |Addition|`3 + 3 = 6`|
+|`-`     |Subtraction|`3 - 3 = 0`|
+|`/`     |Division|`3 / 3 = 1`|
+|`*`     |Multiplication|`3 * 3 = 9`|
+|`^`     |Exponentiation|`3 ^ 3 = 27`|
+|`%`     |Modulus|`6 % 3 = 0`|
 
 ## Logical Operators
 Logical operators evaluate an expression and return either `true` or `false`.
