@@ -33,7 +33,19 @@ Logical operators evaluate an expression and return either `true` or `false`.
 |`^\|`   |Exclusive Or|`(2 > 1) ^\| (3 > 2)` returns `false`|
 
 ## Matrix Operators
-Matrix operations can be performed on 2 matrices that are conformable, or on a matrix and real number.  
+Matrix operations can be performed on 2 matrices that are conformable, or on a matrix and real number.   The following operators are supported. 
 
+|Operator|Description|Expression Format|Example|
+|:------:|-----------|-----------------|-------|
+|`+`     |Addition|Real number + Matrix|`2 + [3 , 2] = [5 , 4]`|
+|        |        |Matrix + Real number|`[3 , 2] + 2 = [5 , 4]`
+|        |        |Matrix + Matrix     |`[1 , 2] + [3 , 4] = [4 , 6]`|
+|`-`     |Subtraction|Real number - Matrix|`2 - [3 , 2] = [-1 , 0]`|
+|        |        |Matrix - Real number|`[3 , 2] - 2 = [1 , 0]`
+|        |        |Matrix - Matrix     |`[1 , 2] - [3 , 4] = [-2 , -2]`|
+|`/`     |Division|`3 / 3 = 1`|
+|`*`     |Multiplication|`3 * 3 = 9`|
+|`^`     |Exponentiation|`3 ^ 3 = 27`|
+|`%`     |Modulus|`6 % 3 = 0`|
 
 
