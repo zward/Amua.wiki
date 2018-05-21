@@ -7,9 +7,14 @@ Many common probability distributions are built-in to Amua.  Distributions can b
 * The cumulative probability (CDF) of a distribution - indicated by the argument _**F**_ 
 * The quantile (inverse CDF) of a distribution - indicated by the argument _**Q**_
 
-
 Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The [plot function](https://github.com/zward/Amua/wiki/Tools#plot-function) tool also provides an easy way to visualize distributions. 
 
+## Types of Distributions
+* [Discrete](#discrete)
+* [Continuous](#continuous)
+* [Multivariate](#multivariate)
+
+## Discrete
 |Distribution|Name|Description|Parameters|Support|
 |:----------:|----|-----------|----------|-------|
 |`Bern`      |Bernoulli|The probability distribution of a single Boolean-valued outcome|`p`: Probability of success|Integers in `{0,1}`|
