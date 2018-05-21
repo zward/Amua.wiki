@@ -9,6 +9,6 @@ Each mathematical object is represented internally as a `Numeric` object.  A `Nu
 * `INTEGER`: Integer (32-bit signed two's complement integer, which has a minimum value of -2<sup>31</sup> and a maximum value of 2<sup>31</sup>-1)
 * `DOUBLE`: Real number (double-precision 64-bit IEEE 754 floating point)
 * `BOOL`: Boolean value equal to `true` or `false`
-* `MATRIX`: Matrix (or vector) of `DOUBLE` elements
+* `MATRIX`: Matrix (or vector) of `DOUBLE` elements.  A matrix can be defined as a [table](https://github.com/zward/Amua/wiki/Tables) or in the expression using square brackets: `[[1 , 2], [3, 4]]`
 
 Amua dynamically infers each object's type and performs the appropriate operation.  An error will be thrown if object types are not conformable.
