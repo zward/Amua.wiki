@@ -49,3 +49,10 @@ Distributions will turn green in the formula bar. Hovering over a distribution n
 |`TruncNorm`|Truncated Normal|A normal distribution bound by min/max values|`μ`: Mean<br> `σ`: Standard deviation `>0`<br> `a`: Minimum value<br> `b`: Maximum value|Real numbers in `[a,b]`|
 |`Unif`     |Uniform|Used to model a continuous distribution where all values are equally likely|`a`: Minimum value, inclusive<br> `b`: Maximum value, exclusive|Real numbers in `[a,b)`|
 |`Weibull`  |Weibull|Often used to model time-to-failure|`a`: Shape parameter `>0`<br> `b`: Scale parameter `>0`|Real numbers `≥0`|
+
+## Multivariate
+|Distribution|Name|Description|Parameters|Support|
+|:----------:|----|-----------|----------|-------|
+|`Dir`      |Dirichlet|A multivariate generalization of the Beta distribution|`α`: Row vector of concentration parameters (Real numbers `>0`)|Row vector of real numbers in `(0,1)` that sum to `1.0`|
+|`Multi`    |Multinomial|A generalization of the Binomial distribution to multiple categories|`n`: Number of trials (Integer `>0`)<br> `p`: Row vector containing event probabilities (real numbers in `[0,1]` that sum to `1.0`)|Row vector of integers in `{0,1,...,n}` that sum to `n`|
+|`MvNorm`   |Multivariate Normal|A multivariate normal distribution|`μ`: Means (column vector)<br> `Σ`: Covariance matrix (symmetric positive definite)|Column vector of real numbers|
