@@ -1,5 +1,4 @@
 
-## Building a Tree
 ### Node Types
 Decision trees are comprised of 3 types of nodes:
    * ![Decision node](https://github.com/zward/Amua/blob/gh-pages/images/decisionNode_16.png) Decision nodes define decision points in the model.  These nodes indicate choices that are under your control.
