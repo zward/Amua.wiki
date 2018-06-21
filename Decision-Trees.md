@@ -1,31 +1,3 @@
-## Contents
-1. [Model Workspace and Properties](#model-workspace-and-properties)
-2. [Building a Tree](#building-a-tree)
-3. [Running the Tree](#running-the-tree)
-4. [Display Options](#display-options)
-
-## Model Workspace and Properties
-
-### Workspace Layout
-The workspace for decision trees is comprised of 3 resizable components:
-
-![Workspace](https://github.com/zward/Amua/blob/gh-pages/images/treeWorkspace.png)
-
-1. Canvas: The model is displayed on the main canvas which can be edited by using the toolbar or by right-clicking on model nodes.
-2. Variable Sidebar: The sidebar displays variables used in the model.  The sidebar can be collapsed/expanded by pressing the small triangle buttons on the sidebar.
-3. Bottom Pane: The bottom area of the screen displays information about the current model.
-   * ![Console](https://github.com/zward/Amua/blob/gh-pages/images/console.png) Console: Displays model output and messages 
-   * ![Formula](https://github.com/zward/Amua/blob/gh-pages/images/formula.png) Formula Bar: Editor for quantitative fields.  Variables, functions, and distributions are color-coded for visual ease
-   * ![Notes](https://github.com/zward/Amua/blob/gh-pages/images/notes.png) Notes: Interactive notes pane to display information about nodes in the tree 
-
-### Model Properties
-Model properties can be accessed from the main menu under Model -> Properties.
-
-![Properties](https://github.com/zward/Amua/blob/gh-pages/images/properties.png)
-#### Model Dimensions
-By default, decision trees in Amua are created with Costs as the outcome of interest, but other dimensions can be easily added. For example, Costs, QALYs, and Deaths could all be used simultaneously in the model.  Each dimension should be given a symbol for the model display, and dimensions are separated by a semi-colon ‘;’ in the data entry fields.  Ratios of two dimensions can also be used as the outcome of interest for sensitivity analyses.
-#### Decimal Precision
-The number of decimal places reported by the model can also be specified here.
 
 ## Building a Tree
 ### Node Types
@@ -57,26 +29,3 @@ Nodes and sub-trees can be deleted by selecting the node/root of the sub-tree an
 Probabilities, payoffs, and costs can be edited on the canvas or the formula bar at the bottom.  The entries will be evaluated when the field/formula bar loses focus and the text will turn red in the event of an error.
 
 Node attributes can also be changed using Find/Replace ![Find](https://github.com/zward/Amua/blob/gh-pages/images/find.png) under the Edit menu.  The scope of the find/replace operation can be made global or field-specific (e.g. only affect payoffs, etc.)
-
-## Running the Tree
-#### Check Tree
-You can click the check tree button ![Check tree](https://github.com/zward/Amua/blob/gh-pages/images/checkTree.png) to ensure that there are no errors before running the model.  Any errors found (such as probabilities that don't sum to 1.0) will be highlighted in yellow and must be addressed before the model can be run.  A list of errors (if any) will also be displayed on the console.
-#### Run Tree
-Click the run button ![Run tree](https://github.com/zward/Amua/blob/gh-pages/images/runTree.png) to run the model.  It is not necessary to check the tree first as this will be done automatically.  The expected values of each node will be appear on the canvas and summary output will be displayed on the console.
-
-## Display Options
-#### Clear
-The clear button ![Clear](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) removes any annotations (such as expected values and highlighting) from the canvas and clears the console.
-#### Tree Alignment
-There are a number of features to help customize your visualization of the tree:
- * OCD: Aligns all nodes horizontally (by level) and ensures adequate vertical spacing
- * ![Vertical spacing](https://github.com/zward/Amua/blob/gh-pages/images/equalY.png) Vertical Spacing: Equalizes the vertical distance between children of the selected node
- * ![Collapse](https://github.com/zward/Amua/blob/gh-pages/images/collapse.png) Collapse/Expand: Collapses or expands the sub-tree beginning at the selected node
- * ![Align Left](https://github.com/zward/Amua/blob/gh-pages/images/alignLeft.png) Align Left: Aligns terminal nodes left - nested one level to the right of their parents
- * ![Align Right](https://github.com/zward/Amua/blob/gh-pages/images/alignRight.png) Align Right: Aligns all terminal nodes to the far right
-
-#### Zoom
-The zoom slider and +/- buttons allow you to zoom in and out on the canvas
-
-#### Screenshot
-The screenshot button ![Screenshot](https://github.com/zward/Amua/blob/gh-pages/images/screenshot.png) copies a snapshot of the canvas to the clipboard that can be pasted in other applications.  You can also save an image of the canvas as a PNG, GIF, or JPEG by going to Model -> Save As... 
