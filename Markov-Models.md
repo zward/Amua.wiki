@@ -6,17 +6,18 @@ Markov models are comprised of 5 types of nodes:
    * ![Markov State](https://github.com/zward/Amua/blob/gh-pages/images/markovState_16.png) Markov States are a set of mutually exclusive, completely exhaustive discrete states in the model.   
    * ![State Transition](https://github.com/zward/Amua/blob/gh-pages/images/stateTransition_16.png) State Transitions define the allowable transitions between Markov States.   
 
+### Markov Trace
+The current model cycle is represented by the variable **_t_**.  The model begins at cycle 0 and all transitions are assumed to happen at the end of each cycle.
+
+The Markov Trace records the prevalence of each state and rewards/counters for each cycle and can be referenced by the variable **_trace_**[_cycle_,_column_] where _cycle_ is the model cycle and _column_ is either the column index (integer) or column name (string) in the trace.
+
 ### Node Attributes
 * Name: Each node can be given a name.  Names do not have to be unique in the tree.
-* Probability: Chance nodes must have probabilities that sum to 1.0.  Probabilities can be entered as decimals, fractions, formulas, variables, or the letter _c_ or _C_ can be entered to indicate a complementary probability (i.e. sums to 1.0). 
-* Payoffs: Terminal nodes contain payoff values for each model dimension.  Payoffs can be entered as decimals, fractions, formulas, or variables.
-* Costs: Intermediate costs (also called 'tolls') can be added to decision or chance nodes by clicking the cost button ![Costs](https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png) on the toolbar or pop-up menu. These costs are added to any payoffs that occur later in the branch, so negative numbers should be used to capture costs.
+* Probability: Chance nodes must have probabilities that sum to 1.0.  Markov States must have initial probabilities (i.e. starting prevalence) that sum to 1.0.  Probabilities can be entered as decimals, fractions, formulas, variables, or the letter _c_ or _C_ can be entered to indicate a complementary probability (i.e. sums to 1.0). 
+* Rewards: Cycle rewards for each Markov State can be defined for each dimension in the model.  
+* State Transition: The next Markov state must be entered for each transition node.   
+* Costs: Intermediate costs (also called 'tolls') can be added to decision, chance, or transition nodes by clicking the cost button ![Costs](https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png) on the toolbar or pop-up menu. These costs are added to any payoffs that occur later in the branch, so negative numbers should be used to capture costs.
 * Notes: More information (ex: notes, citations/sources, etc.) about nodes can be entered in the notes pane at the bottom of the screen.
 
-Probabilities, payoffs, and costs can be edited on the canvas or the formula bar at the bottom.  The entries will be evaluated when the field/formula bar loses focus and the text will turn red in the event of an error.
-
-Node attributes can also be changed using Find/Replace ![Find](https://github.com/zward/Amua/blob/gh-pages/images/find.png) under the Edit menu.  The scope of the find/replace operation can be made global or field-specific (e.g. only affect payoffs, etc.)
-
-### Markov Trace
 
 ### Markov Properties
