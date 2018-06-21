@@ -1,4 +1,5 @@
 * [Home](https://github.com/zward/Amua/wiki/Home)
+* [Workspace](https://github.com/zward/Amua/wiki/Workspace)
 * [Model Types](https://github.com/zward/Amua/wiki/Model-Types)
     * [Decision Trees](https://github.com/zward/Amua/wiki/Decision-Trees)
     * [Markov Models](https://github.com/zward/Amua/wiki/Markov-Models)
