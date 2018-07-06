@@ -22,14 +22,18 @@ Counter names can be referenced globally (like variables), but counter values ar
 * Rewards: Cycle rewards for each Markov State can be defined for each dimension in the model.  Variable rewards by cycle can be defined using a table or other math expression.  A half-cycle correction can also be applied in Markov Properties.         
 * State Transition: The next Markov state must be entered for each transition node.   
 * Termination Condition:  A termination condition must be specified for each Markov Chain.  The chain runs until the condition evaluates to `true`.
-* Counter Updates: Counter update expressions can be added to nodes by clicking the Add/Remove Counter Update button ![Counter Updates](https://github.com/zward/Amua/blob/gh-pages/images/updateCounter_16.png) on the toolbar or pop-up menu.  Counter Updates are applied on entry to each node before any other node attributes are evaluated.  Only one counter update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. Counters are updated via assignment operators that change the value of the current counter.  The following assignment operators are allowed:
-   * `=`: Equals
-   * `++`: Increment by `1`
-   * `--`: Decrement by `1`
-   * `+=`: Add to the current value
-   * `-=`: Subtract from the current value
-   * `*=`: Multiply the current value
-   * `/=`:  Divide the current value
+* Counter Updates: Counter update expressions can be added to nodes by clicking the Add/Remove Counter Update button ![Counter Updates](https://github.com/zward/Amua/blob/gh-pages/images/updateCounter_16.png) on the toolbar or pop-up menu.  Counter Updates are applied on entry to each node before any other node attributes are evaluated.  Only one counter update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. Counters are updated via assignment operators that change the value of the current counter.  The following assignment operators are allowed.  For these examples the counter is initialized to `counter = 3`.
+
+|Operator|Description|Example|
+|:------:|-----------|-------|
+|`=`     |Equals|`counter = 3 + 3` -> `counter=6`|
+|`++`    |Increment by `1`|`counter++` -> `counter=4`|
+|`--`    |Decrement by `1`|`counter--` -> `counter=2`|
+|`+=`    |Add to the current value|`counter+=2` -> `counter=5`|
+|`-=`    |Subtract from the current value|`counter-=2` -> `counter=1`|
+|`*=`    |Multiply the current value|`counter*=2` -> `counter=6`|
+|`/=`    |Divide the current value|`counter/=2` -> `counter=1.5`|
+
 * Costs: Intermediate costs (also called 'tolls') can be added to decision, chance, or transition nodes by clicking the cost button ![Costs](https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png) on the toolbar or pop-up menu. These costs are added to any payoffs that occur later in the branch, so negative numbers should be used to capture costs.
 * Notes: More information (ex: notes, citations/sources, etc.) about nodes can be entered in the notes pane at the bottom of the screen.
 
