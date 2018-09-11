@@ -55,7 +55,7 @@ Click the run button ![Run tree](https://github.com/zward/Amua/blob/gh-pages/ima
 The clear button ![Clear](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) removes any annotations (such as expected values and highlighting) from the canvas and clears the console.
 #### Tree Alignment
 There are a number of features to help customize your visualization of the tree:
- * OCD: Aligns all nodes horizontally (by level) and ensures adequate vertical spacing
+ * OCD (Optimize Current Display): Aligns all nodes horizontally (by level) and ensures adequate vertical spacing
  * ![Vertical spacing](https://github.com/zward/Amua/blob/gh-pages/images/equalY.png) Vertical Spacing: Equalizes the vertical distance between children of the selected node
  * ![Collapse](https://github.com/zward/Amua/blob/gh-pages/images/collapse.png) Collapse/Expand: Collapses or expands the sub-tree beginning at the selected node
  * ![Align Left](https://github.com/zward/Amua/blob/gh-pages/images/alignLeft.png) Align Left: Aligns terminal nodes left - nested one level to the right of their parents
