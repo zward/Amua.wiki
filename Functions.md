@@ -22,8 +22,9 @@ The following functions are available.  Most functions can be applied element-wi
 |`if`   |If Function|`if(<expr>,a,b)`: Returns `a` if the expression is `true` and `b` if it is `false`|`<expr>`: Boolean expression to evaluate<br> `a`: Object returned if `true`<br> `b`: Object returned if `false`|Yes|
 |`invErf`   |Inverse Error Function|`invErf(x)`: Returns the inverse error function evaluated at `x`|Real number in `[-1,1]`|Yes|
 |`log`   |Natural Log|`floor(x)`: Returns the natural logarithm (base `e`) of `x`|Real number `>0`|Yes|
+|`logb`  |Base-b Log|`logb(x,b)`: Returns the base-`b` logarithm of `x`|`x`: Real number `>0`<br> `b`: Real number `>0`|Yes|
 |`logGamma`   |Log-Gamma Function|`logGamma(x)`: Returns the log-Gamma function evaluated at `x`|Real number `>0`|Yes|
-|`log10`   |Base-10 Log|`floor(x)`: Returns the base-`10` logarithm of `x`|Real number `>0`|Yes|
+|`log10`   |Base-10 Log|`log10(x)`: Returns the base-`10` logarithm of `x`|Real number `>0`|Yes|
 |`max`   |Maximum|`max(a,b)`: Returns the maximum of `a` and `b`|`a`: Real number<br> `b`: Real number|No|
 |`min`   |Minimum|`min(a,b)`: Returns the minimum of `a` and `b`|`a`: Real number<br> `b`: Real number|No|
 |`probRescale`   |Probability Rescale|`probRescale(p,t1,t2)`: Rescales a probability `p` from from time interval `t1` to a new time interval `t2`|`p`: Probability in `[0,1]`<br> `t1`: Original time interval `>0`<br> `t2`: New time interval `>0`|Yes|
