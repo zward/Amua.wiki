@@ -15,13 +15,12 @@ If the model contains [tables](https://github.com/zward/Amua/wiki/Tables) you wi
 
 The following conversions are currently supported:
 
-|Language|Model Structure|Distributions|Functions|Matrix Functions|
-|--------|---------------|-------------|---------|----------------|
-|C++     |Yes            |No           |No       |No              |
-|Java    |Yes            |No           |Yes      |No              |
-|Python 3|Yes            |No           |No       |No              |
-|R       |Yes            |No           |No       |No              |
-
+|Language|Model Structure|Distributions|Functions|Matrix Functions|Constants|
+|--------|---------------|-------------|---------|----------------|---------|
+|C++     |Yes            |No           |No       |No              |No       |
+|Java    |Yes            |No           |Yes      |No              |Yes      |
+|Python 3|Yes            |No           |No       |No              |No       |
+|R       |Yes            |No           |No       |No              |No       |
 
 Please [report](https://github.com/zward/Amua/issues) any issues discovered when exporting models from Amua.
 
