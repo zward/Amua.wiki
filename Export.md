@@ -20,7 +20,7 @@ The following conversions are currently supported:
 |C++     |X              |             |         |                |         |X            |
 |Java    |X              |             |X        |                |X        |X            |
 |Python 3|X              |             |         |                |         |X            |
-|R       |X              |             |         |                |X        |X            |
+|R       |X              |             |X        |                |X        |X            |
 
 Please [report](https://github.com/zward/Amua/issues) any issues discovered when exporting models from Amua.
 
