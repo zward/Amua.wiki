@@ -1,8 +1,9 @@
 Model objects can be defined on the workspace sidebar and referenced in model nodes. Objects must be given a unique name.  The following object types can be defined:
-* [Parameters](https://github.com/zward/Amua/wiki/Parameters)
-* [Variables](https://github.com/zward/Amua/wiki/Variables)
-* [Tables](https://github.com/zward/Amua/wiki/Tables)
-* [Constraints](https://github.com/zward/Amua/wiki/Constraints)
+
+![Parameter](https://github.com/zward/Amua/blob/gh-pages/images/parameters2.png) [Parameters](https://github.com/zward/Amua/wiki/Parameters)    
+![Variable](https://github.com/zward/Amua/blob/gh-pages/images/variable.png) [Variables](https://github.com/zward/Amua/wiki/Variables)   
+![Table](https://github.com/zward/Amua/blob/gh-pages/images/table.png) [Tables](https://github.com/zward/Amua/wiki/Tables)   
+![Constraint](https://github.com/zward/Amua/blob/gh-pages/images/constraint.png) [Constraints](https://github.com/zward/Amua/wiki/Constraints)
 
 #### Adding an object
 Click the Add button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/add.png) on the sidebar to define a new object.  
