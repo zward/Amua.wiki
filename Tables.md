@@ -1,12 +1,4 @@
-Tables can be defined to allow models to lookup a specific value or draw from an empirical distribution. A list of defined tables is displayed in the workspace sidebar, as well as key properties such as the table type and size.
-
-## Add/Remove Table
-#### Adding a table 
-Click the Add Table button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/add.png) on the Table sidebar to define a new table.  
-#### Deleting a table
-Select the table in the list and click the Delete button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/delete.png).
-#### Editing a table
-Double-click on a table in the list or select a table and click the Edit button ![Edit](https://github.com/zward/Amua/blob/gh-pages/images/edit.png) to view/edit it.  Each table must be given a unique name.  There are also a few reserved words that cannot be used as table names – an error message will appear if you try to use one of these.  A notes field is also provided for additional information about a table.
+Tables can be defined to allow models to lookup a specific value or draw from an empirical distribution.
 
 ## Entering Table Data
 Table data can be entered manually or imported.
@@ -38,13 +30,16 @@ A lookup table returns the value that corresponds to a particular index.  The fi
 #### Distribution
 A distribution table allows the user to enter an empirical probability distribution.  The first column in a distribution table contains the probability of each entry, and one or more columns of distribution values can be defined.  The expected value of the selected column is calculated when you click 'Evaluate'.  Probabilities must sum to 1.0.
 
+#### Matrix
+A matrix is a two-dimensional object of numbers.  [Matrix functions](https://github.com/zward/Amua/wiki/Matrix-Functions) or [operations](https://github.com/zward/Amua/wiki/Operators#matrix-operators) can be performed on matrices.
+
 ## Using a Table
-Tables can be referenced directly in a model field or used in variable.
 #### Lookup Table
 To get a value from a lookup table type the table name followed by comma-separated braces containing the lookup index and column number: `[index,column]`.  Tables are 0-indexed, so the first column of values is 1 (since the indices are in column 0).  Or you can enter the column name using single or double quotes: `[index,"ColumnName"]` or `[index,'ColumnName']`.
 Lookup tables will turn orange in the formula bar.
 #### Distribution Table
 To return a value from an empirical distribution type the table name followed by parentheses specifying the column index of values from which to sample/return the expected value.  The first column of values is 1.  Or you can enter the column name using single or double quotes.
 Distribution tables will turn green in the formula bar.  The PMF/CDF of the empirical distribution can also be evaluated - hover over the tablename in the formula bar for details.
-#### Show use
-Click the Show Use button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/showUse.png) to highlight occurrences of the selected table in the model.  (Click the Clear button ![Var screen](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) to remove highlighting.)
+#### Matrix
+Matrix entries are referenced by `[row, column]` indices, starting from `[0,0]`.  Matrix rows can be returned as a row vector by entering `[row,:]`.  Similarly, columns can be returned as column vectors by entering `[:,col]`.
+Multiple cells can be returned by specifying a sequence of indices, for example `[0:1, 1:2]`.
