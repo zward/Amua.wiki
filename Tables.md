@@ -42,4 +42,4 @@ To return a value from an empirical distribution type the table name followed by
 Distribution tables will turn green in the formula bar.  The PMF/CDF of the empirical distribution can also be evaluated - hover over the tablename in the formula bar for details.
 #### Matrix
 Matrix entries are referenced by `[row, column]` indices, starting from `[0,0]`.  Matrix rows can be returned as a row vector by entering `[row,:]`.  Similarly, columns can be returned as column vectors by entering `[:,col]`.
-Multiple cells can be returned by specifying a sequence of indices, for example `[0:1, 1:2]`.
+Multiple cells can be returned by specifying a sequence of indices, for example `[0:1, 1:2]`.  Matrices will turn purple in the formula bar.
