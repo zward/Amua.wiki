@@ -3,7 +3,7 @@ Amua models can be exported to other languages, simply click Model -> ![import](
 Languages currently supported include:
 * C++
 * Java
-* Python 3
+* Python 3 (requires NumPy library)
 * R
 
 ![import](https://github.com/zward/Amua/blob/gh-pages/images/screenExport.png)
