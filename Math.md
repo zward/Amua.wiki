@@ -12,3 +12,5 @@ Each mathematical object is represented internally as a `Numeric` object.  A `Nu
 * `MATRIX`: Matrix (or vector) of `DOUBLE` elements.  A matrix can be defined as a [table](https://github.com/zward/Amua/wiki/Tables) or in the expression using square brackets: `[[1 , 2], [3, 4]]`
 
 Amua dynamically infers each object's type and performs the appropriate operation.  An error will be thrown if object types are not conformable.
+
+Integer types will be preserved when possible, but sometimes real numbers (double type) are returned from functions.  To convert back to an integer the result can simply be divided by 1 (integer type), ex: `x/1`.
