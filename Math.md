@@ -13,4 +13,4 @@ Each mathematical object is represented internally as a `Numeric` object.  A `Nu
 
 Amua dynamically infers each object's type and performs the appropriate operation.  An error will be thrown if object types are not conformable.
 
-Integer types will be preserved when possible, but sometimes real numbers (double type) are returned from functions.  To convert back to an integer the result can simply be divided by 1 (integer type), ex: `x/1`.
+Integer types will be preserved when possible, but sometimes real numbers (double type) are returned from functions, ex: `3.0`.  To convert back to an integer the result can simply be divided by 1 (integer type), ex: `3.0/1 -> 3`.
