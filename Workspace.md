@@ -6,7 +6,7 @@
 ## Model Workspace and Properties
 
 ### Workspace Layout
-The workspace for decision trees is comprised of 3 resizable components:
+The workspace is comprised of 3 resizable components:
 
 ![Workspace](https://github.com/zward/Amua/blob/gh-pages/images/screenWorkspace.png)
 
