@@ -15,14 +15,14 @@ The workspace is comprised of 3 resizable components:
 3. Bottom Pane: The bottom area of the screen displays information about the current model.
    * ![Console](https://github.com/zward/Amua/blob/gh-pages/images/console.png) Console: Displays model output and messages. Model objects are color-coded for visual ease and display more information if hovered over
    * ![Notes](https://github.com/zward/Amua/blob/gh-pages/images/notes.png) Notes: Interactive notes pane to display information about nodes in the tree 
-   * ![Parameter sets](https://github.com/zward/Amua/blob/gh-pages/images/notes.png) Parameter Sets: Models can be run with different sets of parameters to explore uncertainty 
+   * ![Parameter sets](https://github.com/zward/Amua/blob/gh-pages/images/parameterSets.png) Parameter Sets: Models can be run with different sets of parameters to explore uncertainty 
 
 ### Model Properties
 Model properties can be accessed from the main menu under Model -> Properties.
 
 ![Properties](https://github.com/zward/Amua/blob/gh-pages/images/properties.png)
 #### Model Dimensions
-By default, decision trees in Amua are created with Costs as the outcome of interest, but other dimensions can be easily added. For example, Costs, QALYs, and Deaths could all be used simultaneously in the model.  Each dimension should be given a symbol for the model display, and dimensions are separated by a semi-colon ‘;’ in the data entry fields.  Ratios of two dimensions can also be used as the outcome of interest for sensitivity analyses.
+By default, decision trees in Amua are created with Costs as the outcome of interest, but other dimensions can be easily added. For example, Costs, QALYs, and Deaths could all be used simultaneously in the model.  Each dimension should be given a symbol for the model display, and dimensions are separated by a semi-colon `;` in the data entry fields.  Ratios of two dimensions can also be used as the outcome of interest for sensitivity analyses.
 #### Decimal Precision
 The number of decimal places reported by the model can also be specified here.
 
