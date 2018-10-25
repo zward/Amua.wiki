@@ -38,7 +38,8 @@ Nodes and sub-trees can be deleted by selecting the node/root of the sub-tree an
 You can click the check model button ![Check tree](https://github.com/zward/Amua/blob/gh-pages/images/checkTree.png) to ensure that there are no errors before running the model.  Any errors found (such as probabilities that don't sum to 1.0) will be highlighted in yellow and must be addressed before the model can be run.  A list of errors (if any) will also be displayed on the console.
 #### Run Model
 Click the run button ![Run tree](https://github.com/zward/Amua/blob/gh-pages/images/runTree.png) to run the model.  It is not necessary to check the model first as this will be done automatically. For Markov models, a single Markov Chain can be run by first selecting the chain root and running the model.  If no chain is selected all chains will be run.  
-Strategy results will appear on the canvas and summary output will be displayed in the console.
+
+After the model has run strategy results will appear on the canvas and summary output will be displayed in the console.
 
 
 ## Display Options
