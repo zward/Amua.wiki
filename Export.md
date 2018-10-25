@@ -9,7 +9,7 @@ Languages currently supported include:
 ![import](https://github.com/zward/Amua/blob/gh-pages/images/screenExport.png)
 
 During export, [statistical](https://github.com/zward/Amua/wiki/Distribution) expressions will be converted to their expected values in the resulting code - the original expressions will be retained in the comments.  Unique names will also be generated for each node during export.
-If the model contains [tables](https://github.com/zward/Amua/wiki/Tables) you will have 2 export options for tables:
+There are two export options for [tables](https://github.com/zward/Amua/wiki/Tables): 
 * In-line: Explicitly defines table data in the exported code
 * Separate Files: Creates a separate .csv file for each table and generates code to read-in these data
 
@@ -22,6 +22,6 @@ The following conversions are currently supported:
 |Python 3|X              |         |             |X        |X               |X            |
 |R       |X              |         |             |X        |X               |X            |
 
-Please [report](https://github.com/zward/Amua/issues) any issues discovered when exporting models from Amua.
+Please [report](https://github.com/zward/Amua/issues) any issues discovered when exporting models from Amua.  And feel free to suggest other languages that would be useful to support.  (Julia, anyone?)
 
 
