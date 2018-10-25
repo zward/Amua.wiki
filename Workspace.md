@@ -8,10 +8,10 @@
 ### Workspace Layout
 The workspace for decision trees is comprised of 3 resizable components:
 
-![Workspace](https://github.com/zward/Amua/blob/gh-pages/images/treeWorkspace.png)
+![Workspace](https://github.com/zward/Amua/blob/gh-pages/images/screenWorkspace.png)
 
 1. Canvas: The model is displayed on the main canvas which can be edited by using the toolbar or by right-clicking on model nodes.
-2. Variable Sidebar: The sidebar displays variables used in the model.  The sidebar can be collapsed/expanded by pressing the small triangle buttons on the sidebar.
+2. Object Sidebar: The sidebar displays [model objects](https://github.com/zward/Amua/wiki/Model-Objects).  The sidebar can be collapsed/expanded by pressing the small triangle buttons on the sidebar.
 3. Bottom Pane: The bottom area of the screen displays information about the current model.
    * ![Console](https://github.com/zward/Amua/blob/gh-pages/images/console.png) Console: Displays model output and messages 
    * ![Formula](https://github.com/zward/Amua/blob/gh-pages/images/formula.png) Formula Bar: Editor for quantitative fields.  Variables, functions, and distributions are color-coded for visual ease
