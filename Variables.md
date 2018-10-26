@@ -5,7 +5,8 @@ Variable names can be referenced globally (like parameters), but variable values
 ### Variable Updates
 Variables are updated via Variable Update ![Counter Updates](https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png) expressions attached to nodes (see below).
 
-Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button ![Variable Updates](https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png) on the toolbar or pop-up menu.  Variable Updates are applied on entry to each node before any other node attributes are evaluated.  Only one variable update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. Variables are updated via assignment operators that change the value of the current variable.  The following assignment operators are allowed.  For these examples the variable is initialized to `var = 3`.
+Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button ![Variable Updates](https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png) on the toolbar or pop-up menu.  Variable Updates are applied on entry to each node before any other node attributes are evaluated.  Only one variable update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. Variables are updated via assignment operators that change the value of the current variable.  The following assignment operators are allowed.  
+For these examples the variable is initialized to `var = 3`.
 
 |Operator|Description|Example|
 |:------:|-----------|-------|
