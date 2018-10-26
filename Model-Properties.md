@@ -15,7 +15,7 @@ By default, decision trees in Amua are created with Costs as the outcome of inte
 ### Simulation Properties
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Simulation.png" width=370>
 
-Models can be run as a cohort simulation or as an individual-level Monte Carlo simulation.  If Monte Carlo is selected the random number generator can be seeded so that the same results can be obtained each time the model is run.
+Models can be run as a cohort simulation or as an individual-level Monte Carlo simulation.  If Monte Carlo is selected the random number generator can be seeded so that the same results are obtained each time the model is run.
 
 ### Markov Properties
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Markov.png" width=370>
