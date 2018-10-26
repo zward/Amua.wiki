@@ -1,1 +1,3 @@
-Constraints specify logical relationships between model objects.  For example, suppose two parameters `a` and `b` are drawn from distributions that overlap.  Specifying the constraint `a < b` will ensure that `a` is always less than `b` when sampling parameter values in the model.
+Constraints <img src="https://github.com/zward/Amua/blob/gh-pages/images/constraint.png" width=12> specify [logical relationships](https://github.com/zward/Amua/wiki/Operators#logical-operators) between [model objects](https://github.com/zward/Amua/wiki/Model-Objects).  
+
+For example, suppose two [parameters](https://github.com/zward/Amua/wiki/Parameters) <img src="https://github.com/zward/Amua/blob/gh-pages/images/parameter.png" width=12> `a` and `b` are drawn from distributions that overlap.  Specifying the constraint `a < b` will ensure that `a` is always less than `b` when sampling parameter values in the model.
