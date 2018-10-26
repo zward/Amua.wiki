@@ -12,7 +12,7 @@ The workspace is comprised of 3 resizable components:
 2. Object Sidebar: The sidebar displays [model objects](https://github.com/zward/Amua/wiki/Model-Objects).  The sidebar can be collapsed/expanded by pressing the small triangle buttons on the sidebar.
 3. Bottom Pane: The bottom area of the screen displays information about the current model.
    * <img src="https://github.com/zward/Amua/blob/gh-pages/images/console.png" width=16> Console: Displays model output and messages. Model objects are color-coded for visual ease and display more information if hovered over
-   * ![Notes](https://github.com/zward/Amua/blob/gh-pages/images/notes.png) Notes: Interactive notes pane to display information about nodes in the tree 
+   * ![Notes](https://github.com/zward/Amua/blob/gh-pages/images/notes.png) Notes: Interactive notes pane to display information about model nodes
    * ![Parameter sets](https://github.com/zward/Amua/blob/gh-pages/images/parameterSets.png) Parameter Sets: Models can be run with different sets of parameters to explore uncertainty 
 
 ## Building a Model
