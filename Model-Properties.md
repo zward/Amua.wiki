@@ -16,3 +16,11 @@ By default, decision trees in Amua are created with Costs as the outcome of inte
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Simulation.png" width=370>
 
 Models can be run as a cohort simulation or as an individual-level Monte Carlo simulation.  If Monte Carlo is selected the random number generator can be seeded so that the same results can be obtained each time the model is run.
+
+### Markov Properties
+<img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Markov.png" width=370>
+
+Additional properties can be set for Markov models:
+* Max cycles: A backstop used to stop the simulation in case the termination condition is never met
+* Half-cycle correction: If selected this will apply a half-cycle correction to the first and last cycles of the simulation
+* Discounting:  A discount rate can be specified for each model dimension and the first cycle in which discounting should occur can also be specified
