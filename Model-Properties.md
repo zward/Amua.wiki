@@ -9,8 +9,8 @@ By default, decision trees in Amua are created with Costs as the outcome of inte
 
 #### Analysis Type
 * Expected Value: Calculates the expected value of each model dimension
-* Cost-Effectiveness Analysis (CEA): Calculates the incremental cost-effectiveness ratio (ICER) of all strategies compared to the specified baseline strategy.  Model dimensions must be selected as 'Costs' and 'Effects'
-* Benefit-Cost Analysis (BCA): Calculates the net monetary benefit (NMB) of all strategies based on the specified willingness-to-pay (WTP) threshold.  Model dimensions must be selected as 'Costs' and 'Effects'
+* Cost-Effectiveness Analysis (CEA): Calculates the incremental cost-effectiveness ratio (ICER) of all strategies compared to the specified baseline strategy.  Model dimensions must be selected as 'Cost' and 'Effect'
+* Benefit-Cost Analysis (BCA): Calculates the net monetary benefit (NMB) of all strategies based on the specified willingness-to-pay (WTP) threshold.  Model dimensions must be selected as 'Cost' and 'Benefit'
 
 ### Simulation Properties
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Simulation.png" width=370>
