@@ -23,3 +23,4 @@ The Markov Trace records the prevalence of each state and rewards/counters for e
 
 
 ### Markov Properties
+See [model properties](https://github.com/zward/Amua/wiki/Model-Properties#markov-properties)
