@@ -6,13 +6,13 @@ Model objects can be defined on the workspace sidebar and referenced in model no
 ![Constraint](https://github.com/zward/Amua/blob/gh-pages/images/constraint.png) [Constraints](https://github.com/zward/Amua/wiki/Constraints)
 
 #### Adding an object
-Click the Add button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/add.png) on the sidebar to define a new object.  
+Click the Add button <img src="https://github.com/zward/Amua/blob/gh-pages/images/add.png" width=12> on the sidebar to define a new object.  
 
 #### Editing an object
-Double-click on an object in the table or select a row and click the Edit button ![Add](https://github.com/zward/Amua/blob/gh-pages/images/edit.png) to view/edit it.  
+Double-click on an object in the table or select a row and click the Edit button <img src="https://github.com/zward/Amua/blob/gh-pages/images/edit_16.png" width=12> to view/edit it.  
 
 #### Deleting an object
-Select the object in the table and click the Delete button ![Delete](https://github.com/zward/Amua/blob/gh-pages/images/delete.png).
+Select the object in the table and click the Delete button <img src="https://github.com/zward/Amua/blob/gh-pages/images/delete.png" width=12>.
 
-#### Show use
-Click the Show Use button ![ShowUse](https://github.com/zward/Amua/blob/gh-pages/images/showUse.png) to highlight occurrences of the selected object in the model.  (Click the Clear button ![Clear](https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png) to remove highlighting.)
+#### Highlight use
+Click the Highlight Use button <img src="https://github.com/zward/Amua/blob/gh-pages/images/highlight_16.png" width=12> to highlight occurrences of the selected object in the model.  (Click the Clear button <img src="https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png" width=12> to remove highlighting.)
