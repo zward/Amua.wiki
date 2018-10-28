@@ -21,7 +21,7 @@ Child nodes can be added to a selected parent node in a few ways:
    * Double-click:  This will add 2 child nodes to the selected node if it has no children - otherwise only 1 node will be added
    * Toolbar:  Click the appropriate node type on the toolbar to add it to the tree
    * Right-click:  Right-click on the parent node to show the pop-up menu, then choose Add -> and select the node type
-   * Copy/Paste: Existing sub-trees can be copied and pasted elsewhere in the tree using the Edit menu, pop-up menu, or keyboard shortcuts (Ctrl-C, Ctrl-V)
+   * Copy/Paste: Existing sub-trees can be copied and pasted elsewhere in the tree using the Edit menu, pop-up menu, or keyboard shortcuts (`Ctrl-C`, `Ctrl-V`)
 
 Note attributes can be edited on the canvas or in the formula bar at the top.  The entries will be evaluated when the field/formula bar loses focus and the text will turn red in the event of an error.
 
@@ -31,7 +31,11 @@ Node attributes can also be changed using Find/Replace ![Find](https://github.co
 ![Change type](https://github.com/zward/Amua/blob/gh-pages/images/changeType.png) Chance and terminal/transition nodes can be switched back and forth via the toolbar or the pop-up menu.
 
 ### Removing Nodes
-Nodes and sub-trees can be deleted by selecting the node/root of the sub-tree and pressing 'Delete' on the keyboard, or by clicking <img src="https://github.com/zward/Amua/blob/gh-pages/images/delete.png" width=12> 'Delete' on the pop-up menu.  Nodes/sub-trees can also be cut and pasted elsewhere using the Edit menu, pop-up menu, or keyboard shortcuts (Ctrl-X, Ctrl-V)
+Nodes and sub-trees can be removed by selecting the node/root of the sub-tree and pressing `Delete` on the keyboard, or by clicking <img src="https://github.com/zward/Amua/blob/gh-pages/images/delete.png" width=12> 'Delete' on the pop-up menu.  
+
+Nodes/sub-trees can also be cut and pasted elsewhere using the Edit menu, pop-up menu, or keyboard shortcuts (`Ctrl-X`, `Ctrl-V`).
+
+Alternative, you can always <img src="https://github.com/zward/Amua/blob/gh-pages/images/undo_16.png" width=12> Undo or <img src="https://github.com/zward/Amua/blob/gh-pages/images/redo_16.png" width=12> Redo actions using the Edit menu or keyboard shortcuts (`Ctrl-Z`, `Ctrl-Y`).
 
 ## Running a Model
 #### Check Model
