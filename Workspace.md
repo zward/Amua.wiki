@@ -31,7 +31,7 @@ Node attributes can also be changed using Find/Replace ![Find](https://github.co
 ![Change type](https://github.com/zward/Amua/blob/gh-pages/images/changeType.png) Chance and terminal/transition nodes can be switched back and forth via the toolbar or the pop-up menu.
 
 ### Removing Nodes
-Nodes and sub-trees can be deleted by selecting the node/root of the sub-tree and pressing 'Delete' on the keyboard, or by clicking 'Delete' on the pop-up menu.  Nodes/sub-trees can also be cut and pasted elsewhere using the Edit menu, pop-up menu, or keyboard shortcuts (Ctrl-X, Ctrl-V)
+Nodes and sub-trees can be deleted by selecting the node/root of the sub-tree and pressing 'Delete' on the keyboard, or by clicking <img src="https://github.com/zward/Amua/blob/gh-pages/images/delete.png" width=12> 'Delete' on the pop-up menu.  Nodes/sub-trees can also be cut and pasted elsewhere using the Edit menu, pop-up menu, or keyboard shortcuts (Ctrl-X, Ctrl-V)
 
 ## Running a Model
 #### Check Model
