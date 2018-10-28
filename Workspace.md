@@ -35,7 +35,7 @@ Nodes and sub-trees can be removed by selecting the node/root of the sub-tree an
 
 Nodes/sub-trees can also be cut and pasted elsewhere using the Edit menu, pop-up menu, or keyboard shortcuts (`Ctrl-X`, `Ctrl-V`).
 
-Alternative, you can always <img src="https://github.com/zward/Amua/blob/gh-pages/images/undo_16.png" width=12> Undo or <img src="https://github.com/zward/Amua/blob/gh-pages/images/redo_16.png" width=12> Redo actions using the Edit menu or keyboard shortcuts (`Ctrl-Z`, `Ctrl-Y`).
+Alternatively, you can always <img src="https://github.com/zward/Amua/blob/gh-pages/images/undo_16.png" width=12> Undo or <img src="https://github.com/zward/Amua/blob/gh-pages/images/redo_16.png" width=12> Redo actions using the Edit menu or keyboard shortcuts (`Ctrl-Z`, `Ctrl-Y`).
 
 ## Running a Model
 #### Check Model
