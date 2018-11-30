@@ -19,6 +19,7 @@
     * [Constants](https://github.com/zward/Amua/wiki/Constants)
 * [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
 * [Model Calibration](https://github.com/zward/Amua/wiki/Model-Calibration)
+* [Model Documentation](https://github.com/zward/Amua/wiki/Document-Model)
 * [Model Export](https://github.com/zward/Amua/wiki/Export)
 * [Tools](https://github.com/zward/Amua/wiki/Tools)
 * [Charts](https://github.com/zward/Amua/wiki/Charts)
