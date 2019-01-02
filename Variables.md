@@ -2,12 +2,14 @@ Variables <img src="https://github.com/zward/Amua/blob/gh-pages/images/variable.
 
 Variable names can be referenced globally (like parameters), but variable values are local (i.e. tracked separately) within each strategy <img src="https://github.com/zward/Amua/blob/gh-pages/images/modelTree_16.png" width=12> or Markov Chain <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>. In cohort simulations, each variable has a single value per model cycle. In Monte Carlo simulations the variables for each individual are updated separately.  
 
-**Variables do not change values automatically, but must be updated via a variable update operation.**
-
 ### Variable Updates
-Variables are updated via Variable Update <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> expressions attached to nodes (see below).
+Variables are updated via Variable Update <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> expressions attached to nodes (see below).  Any dependent variables will also be updated after all explicitly-defined variable updates are performed.
 
-Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> on the toolbar or pop-up menu.  Variable Updates are applied on entry to each node before any other node attributes are evaluated.  Only one variable update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. Variables are updated via assignment operators that change the value of the current variable.  The following assignment operators are allowed.  
+Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> on the toolbar or pop-up menu.  Variable Updates are applied on entry to each node before any other node attributes are evaluated.  In Markov models, Variable Updates attached to a Markov Chain node <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12> will be performed at the beginning of each cycle (including cycle 0).
+
+Only one variable update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. 
+
+Variables are updated via assignment operators that change the value of the current variable.  The following assignment operators are allowed.  
 
 For these examples the variable is initialized to `var = 3`.
 
