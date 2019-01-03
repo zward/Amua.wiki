@@ -2,6 +2,8 @@ Variables <img src="https://github.com/zward/Amua/blob/gh-pages/images/variable.
 
 Variable names can be referenced globally (like parameters), but variable values are local (i.e. tracked separately) within each strategy <img src="https://github.com/zward/Amua/blob/gh-pages/images/modelTree_16.png" width=12> or Markov Chain <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>. In cohort simulations, each variable has a single value per model cycle. In Monte Carlo simulations the variables for each individual are updated separately.  
 
+At the beginning of the model, all Variables are initialized to the values entered in their 'expression' textbox.
+
 ### Variable Updates
 Variables are updated via Variable Update <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> expressions attached to nodes (see below).  Any dependent variables will also be updated after all explicitly-defined variable updates are performed.
 
