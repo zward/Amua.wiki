@@ -11,6 +11,8 @@ The current model cycle is represented by the variable **_t_**.  The model begin
 
 The Markov Trace records the prevalence of each state and rewards/counters for each cycle and can be referenced by the variable **_trace_**[_cycle_,_column_] where _cycle_ is the model cycle and _column_ is either the column index (integer) or column name (string) in the trace.
 
+The value of each variable is also recorded in the trace each cycle.  In Monte Carlo Markov models the expected value (i.e. mean across individuals) of each variable is recorded.
+
 ### Node Attributes
 * Name: Each node can be given a name.  Markov State <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovState_16.png" width=12> names must be unique within the Markov Chain <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>.
 * Probability: Chance nodes <img src="https://github.com/zward/Amua/blob/gh-pages/images/chanceNode_16.png" width=12> must have probabilities that sum to `1.0`. Markov States <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovState_16.png" width=12> must have initial probabilities (i.e. starting prevalence) that sum to `1.0`.  The letter **_c_** or **_C_** can be entered to indicate a complementary probability (i.e. sums to `1.0`). 
