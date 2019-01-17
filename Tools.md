@@ -13,4 +13,4 @@ Ex: _Comparing the Triangular and PERT (Triangular to Beta) distributions using 
 This tool allows you to visualize a 3d function in terms of _x_ and _y_.  The [math](https://github.com/zward/Amua/wiki/Math) expression entered must be in terms of _x_ and _y_ for the function to be evaluated.   Model [variables](https://github.com/zward/Amua/wiki/Variables), [distributions](https://github.com/zward/Amua/wiki/Distributions), and [tables](https://github.com/zward/Amua/wiki/Tables) can also be used in the expression.  Press the Enter key or click Plot to plot the surface.  You can change the min/max of the _x_ or _y_ domain and number of intervals at which the surface is evaluated.
 The surface plot is interactive.  You can zoom in by holding Shift+Left click and moving the mouse.  The surface plot and also be moved within the viewport by holding Ctrl+Left click and moving the mouse.
 
-![Plot2](https://github.com/zward/Amua/blob/gh-pages/images/plotSurface.png) 
+![Plot2](https://github.com/zward/Amua/blob/gh-pages/images/screenPlotSurface.png) 
