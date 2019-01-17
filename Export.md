@@ -13,7 +13,7 @@ There are two export options for [tables](https://github.com/zward/Amua/wiki/Tab
 * In-line: Explicitly defines table data in the exported code
 * Separate Files: Creates a separate .csv file for each table and generates code to read-in these data
 
-The following conversions are currently supported:
+The following conversions are currently supported (with the plan to eventually support all features):
 
 |Language|Model Structure|Operators|Distributions|Functions|Matrix Functions|Lookup Tables|
 |--------|:-------------:|:-------:|:-----------:|:-------:|:--------------:|:-----------:|
