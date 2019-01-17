@@ -23,4 +23,5 @@
 * [Model Export](https://github.com/zward/Amua/wiki/Export)
 * [Tools](https://github.com/zward/Amua/wiki/Tools)
 * [Charts](https://github.com/zward/Amua/wiki/Charts)
+* [FAQ](https://github.com/zward/Amua/wiki/FAQ)
 * [Referenced Libraries](https://github.com/zward/Amua/wiki/Referenced-Libraries)
