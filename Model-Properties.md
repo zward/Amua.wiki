@@ -21,6 +21,7 @@ Models can be run as a cohort simulation or as an individual-level Monte Carlo s
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Markov.png" width=370>
 
 Additional properties can be set for [Markov Models](https://github.com/zward/Amua/wiki/Markov-Models) <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>:
-* Max cycles: A backstop used to stop the simulation in case the termination condition is never met
+* Max cycles: A backstop used to stop the simulation in case the termination condition is never met   
+* State Prevalence Decimals: Sets the decimal places for rounding state prevalence in the Markov Trace
 * Half-cycle correction: If selected this will apply a half-cycle correction to the rewards in the first and last cycle of the simulation
 * Discounting:  A discount rate can be specified for each model dimension and the first cycle in which discounting should occur can also be specified
