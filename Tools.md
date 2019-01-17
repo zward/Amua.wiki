@@ -5,7 +5,7 @@ This tool allows you to visualize a function in terms of _x_.  The [math](https:
 
 Selecting multi-plot will add new lines to the existing plot instead of clearing the plot.  This is a good place to explore distributions.
 
-Ex: _Comparing the Triangular and Triangular to Beta distributions using the same parameters._
+Ex: _Comparing the Triangular and PERT (Triangular to Beta) distributions using the same parameters._
 
 ![Plot2](https://github.com/zward/Amua/blob/gh-pages/images/screenPlotFx2.png)
 
