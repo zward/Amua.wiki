@@ -24,6 +24,6 @@ java -Xdock:name=Amua -Xdock:icon=logo_48.png -jar Amua-0.1.0.jar
 ```
    - Save it as 'LaunchAmua.command'
 
-- Next you need to set 'execute' on the file.  Go to the terminal and navigate to the directory with the command file.
+- Next you need to set 'execute' on the launch script.  Go to the terminal and navigate to the directory with the command file.
 Enter `chmod u+x LaunchAmua.command`
 - Now you can double-click "LaunchAmua.command" to start the program.  You should see the Amua icon in the dock now. (Note: The dock application name still says 'java' for some versions of Mac OS)
