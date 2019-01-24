@@ -20,7 +20,7 @@ The value of each variable is also recorded in the trace each cycle.  In Monte C
 * State Transition: The next Markov State <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovState_16.png" width=12> must be entered for each transition node <img src="https://github.com/zward/Amua/blob/gh-pages/images/stateTransition_16.png" width=12>.   
 * Termination Condition:  A termination condition must be specified for each Markov Chain <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>.  The chain runs until the condition evaluates to `true`.
 * Variable Updates: <img src="https://github.com/zward/Amua/blob/gh-pages/images/variable.png" width=12> Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> on the toolbar or pop-up menu.  See [variables](https://github.com/zward/Amua/wiki/Variables) for more information.
-* Costs: Costs can be added to nodes by clicking the cost button <img src="https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png" width=12> on the toolbar or pop-up menu.
+* Costs: Costs (or transition rewards) can be added to nodes by clicking the cost button <img src="https://github.com/zward/Amua/blob/gh-pages/images/cost_16.png" width=12> on the toolbar or pop-up menu.
 * Notes: More information (ex: notes, citations/sources, etc.) about nodes can be entered in the notes pane <img src="https://github.com/zward/Amua/blob/gh-pages/images/notes.png" width=12> at the bottom of the screen.
 
 
