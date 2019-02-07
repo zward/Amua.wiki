@@ -17,3 +17,4 @@ The following matrix functions are available.  Matrix functions turn maroon in t
 |`softmax`  |Softmax Function (Normalized Exponential)|`softmax(X)`: Returns a row vector with the exponentiated elements of `X` renormalized to sum to `1.0`|`X`: Row vector of real numbers|
 |`stack`    |Stack Row Vectors|`stack(X_1, X_2, ..., X_n)`: Returns a matrix of stacked row vectors|`X_1` to `X_n`: Row vectors|
 |`tp`    |Matrix Transpose|`tp(X)`: Returns the transpose of `X`|`X`: Matrix|
+|`tr`    |Matrix Trace    |`tr(X)`: Returns the trace (i.e. sum of diagonal elements) of `X`|`X`: Square matrix|
