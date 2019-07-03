@@ -1,6 +1,6 @@
 ### Model Runs
-Once a model has been developed there are various options to run it:
-* [Base Case](https://github.com/zward/Amua/wiki/Base-Case)
-* [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
-* [Batch Runs](https://github.com/zward/Amua/wiki/Batch-Runs)
-* [Scenarios](https://github.com/zward/Amua/wiki/Scenarios)
+Once a model has been developed there are various options for running simulations:
+* <img src="https://github.com/zward/Amua/blob/gh-pages/images/runTree_16.png"> [Base Case](https://github.com/zward/Amua/wiki/Base-Case)
+* [Sensitivity Analyses](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
+* <img src="https://github.com/zward/Amua/blob/gh-pages/images/runBatch.png"> [Batch Runs](https://github.com/zward/Amua/wiki/Batch-Runs)
+* <img src="https://github.com/zward/Amua/blob/gh-pages/images/scenario_16.png"> [Scenarios](https://github.com/zward/Amua/wiki/Scenarios)
