@@ -3,6 +3,7 @@ The following properties tabs are available:
 * [Analysis](#analysis-properties)
 * [Simulation](#simulation-properties)
 * [Markov](#markov-properties)
+* [Subgroups](#subgroup-properties)
 
 ***
 
@@ -38,8 +39,21 @@ By default, models in Amua are created with Costs as the outcome of interest, bu
 ### Markov Properties
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Markov.png" width=370>
 
-Additional properties can be set for [Markov Models](https://github.com/zward/Amua/wiki/Markov-Models) <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>:
-* Max cycles: A backstop used to stop the simulation in case the termination condition is never met   
-* State Prevalence Decimals: Sets the decimal places for rounding state prevalence in the Markov Trace
-* Half-cycle correction: If selected this will apply a half-cycle correction to the rewards in the first and last cycle of the simulation
-* Discounting:  A discount rate can be specified for each model dimension and the first cycle in which discounting should occur can also be specified
+Additional properties can be set for [Markov Models](https://github.com/zward/Amua/wiki/Markov-Models) <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12>.
+
+|Property|Description|
+|--------|-----------|
+|Max cycles|A backstop used to stop the simulation in case the termination condition is never met|
+|Show trace|Option to display the Markov trace or not after simulation|
+|State Prevalence Decimals|Sets the decimal places for rounding state prevalence in the Markov Trace|
+|Half-cycle correction|If selected this will apply a half-cycle correction to the rewards in the first and last cycle of the simulation|
+|Discounting|A discount rate can be specified for each model dimension and the first cycle in which discounting should occur can also be specified|
+
+***
+
+### Subgroup Properties
+<img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Subgroups.png" width=370>
+
+Subgroup results can be calculated for Monte Carlo simulations.  This is especially useful for Extended Cost-Effectiveness Analysis.
+
+Subgroups are defined based on individual-level [variables](https://github.com/zward/Amua/wiki/Variables).  Each subgroup must have a unique name, but they do not have to be mutually exclusive.  Inclusion in subgroups is determined by boolean expressions and can be based on discrete variables (e.g. urban/rural) or continuous variables (e.g. quantile of SES), or some combination (e.g. urban poor).
