@@ -1,4 +1,4 @@
-### Scenarios
+### <img src="https://github.com/zward/Amua/blob/gh-pages/images/scenario_16.png"> Scenarios
 Scenarios are defined and saved as part of the model.  This feature allows a workflow of defined runs to be created and repeated as needed, and is especially useful for 'production runs' (i.e. repeating a complete set of runs for an analysis).  Scenario results are summarized and can be exported.
 
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenScenarios.png" width=800>
