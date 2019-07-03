@@ -2,6 +2,7 @@
 [What is the difference between a parameter and a variable?](#What-is-the-difference-between-a-parameter-and-a-variable)   
 [Why does it say my probabilities do not sum to 1?](#Why-does-it-say-my-probabilities-do-not-sum-to-1)   
 [What is the order of operations at each node?](#What-is-the-order-of-operations-at-each-node)   
+[How do I increase the Java heap size?](#How-do-I-increase-the-Java-heap-size)   
 [How do I report a bug?](#How-do-I-report-a-bug)   
 [How do I request a new feature?](#How-do-I-request-a-new-feature)   
 [Is Amua stable?](#Is-Amua-stable)
@@ -25,6 +26,15 @@ Amua has a tolerance of 10<sup>-8</sup> set internally to deal with this issue, 
 3. Explicit variable updates (if applicable)
 4. Implicit (dependent) variable updates (if applicable)
 5. Child probabilities are calculated
+
+***
+#### How do I increase the Java heap size?
+Amua runs on a Java Virtual Machine (JVM) which is allocated some memory when it starts up.  You can see how much memory is available by going to Help -> Error Log and scrolling to the bottom where it reports Heap - Max Memory.
+
+You may need to request more memory than the default however.  For example, if you are running a Monte Carlo simulation with many individuals the model may become unresponsive if you run out of memory.  To request more memory you need to tell the JVM to allocate a larger heap space when Amua starts up.  This can be done from the command line, or by creating a shortcut to the Amua jar.  The advantage of creating a shortcut is that it can be re-used.  
+
+*Windows*: To create a shortcut, right-click on the Amua jar and select 'Create shortcut'.  In the shortcut properties edit the Target to be: `java -Xmx[choose memory] -jar [path to Amua.jar]`.  For example: `java -Xmx8g -jar C:\Users\zward\Dropbox\Amua\jars\Amua_0.2.1.jar`  will open Amua with a max heap size of 8GB. You can increase the heap size up to 4GB on a 32 bit system, or higher if you're on a 64 bit system.  Click 'Ok' and then double-click the shortcut to open Amua.  Check the system properties in the Error Log to make sure the maximum heap size has been increased.
+
 
 ***
 #### How do I report a bug?
