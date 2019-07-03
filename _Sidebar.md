@@ -3,6 +3,7 @@
 * [Development Environment](https://github.com/zward/Amua/wiki/Environment)
     * [Workspace](https://github.com/zward/Amua/wiki/Workspace)
     * [Model Properties](https://github.com/zward/Amua/wiki/Model-Properties)
+    * [Expression Builder](https://github.com/zward/Amua/wiki/Expression-Builder)
 * [Model Types](https://github.com/zward/Amua/wiki/Model-Types)
     * [Decision Trees](https://github.com/zward/Amua/wiki/Decision-Trees)
     * [Markov Models](https://github.com/zward/Amua/wiki/Markov-Models)
