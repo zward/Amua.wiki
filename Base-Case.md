@@ -1,5 +1,5 @@
-### Base Case
-Selecting Run -> Run Model or clicking the run button ![Run tree](https://github.com/zward/Amua/blob/gh-pages/images/runTree.png) will run the base case of the model.
+### <img src="https://github.com/zward/Amua/blob/gh-pages/images/runTree_16.png"> Base Case
+Selecting Run -> Run Model or clicking the run button <img src="https://github.com/zward/Amua/blob/gh-pages/images/runTree_16.png"> will run the base case of the model.
 
 In the base case there is no parameter uncertainty.  That is, all [parameters](https://github.com/zward/Amua/wiki/Parameters) are deterministic and any parameter [distributions](https://github.com/zward/Amua/wiki/Distributions) are set to the their expected values.
 
