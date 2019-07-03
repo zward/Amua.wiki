@@ -12,6 +12,7 @@ The following properties tabs are available:
 #### Model Dimensions
 By default, models in Amua are created with Costs as the outcome of interest, but other dimensions can be easily added. For example, Costs, QALYs, and Deaths could all be used simultaneously in the model.  Each dimension should be given a symbol for the model display, and dimensions are separated by a semi-colon `;` in the data entry fields. The number of decimal places reported by the model can also be specified here.
 
+#### Analysis Type
 |Analysis Type|Description|
 |-------------|-----------|
 |Expected Value|Calculates the expected value of each model dimension|
@@ -23,10 +24,14 @@ By default, models in Amua are created with Costs as the outcome of interest, bu
 ### Simulation Properties
 <img src="https://github.com/zward/Amua/blob/gh-pages/images/screenProperties-Simulation.png" width=370>
 
-* Simulation type: Models can be run as a cohort simulation or as an individual-level Monte Carlo simulation.  Selecting Monte Carlo simulation enables other simulation options and the allows for the definition of subgroups (see below).  
-* Cohort size/# simulations: Specifies the size of the cohort if cohort simulation is selected, or the number of individuals to simulate if Monte Carlo simulation is selected.
 
-If Monte Carlo is selected the random number generator can be seeded so that the same results are obtained each time the model is run.
+|Property|Description|
+|--------|-----------|
+|Simulation type|Models can be run as a cohort simulation or as an individual-level Monte Carlo simulation.  Selecting Monte Carlo simulation enables other simulation options and the allows for the definition of subgroups (see below)|
+|Cohort size/# simulations|Specifies the size of the cohort if cohort simulation is selected, or the number of individuals to simulate if Monte Carlo simulation is selected|
+|Seed RNG and Seed|Allows the random number generator to be seeded for Monte Carlo simulation so that the same results are obtained each time the model is run|
+|Display individual-level results|Displays a summary of individual-level results from a Monte Carlo simulation.<br>*Note*: Selecting this option uses more memory and may affect model performance.  You may need to increase the Java heap size (see [FAQ](https://github.com/zward/Amua/wiki/FAQ)) if simulating many individuals.|
+|Multi-thread simulation|Allows the model to be run on multiple cores.<br>*Note*: This option will typically always be faster than serial execution for Monte Carlo Decision Trees, but due to extra overhead it may not always result in faster Markov Monte Carlo simulations.  Benchmarking the simulation time with different numbers of threads is recommended to ensure the best performance|
 
 ***
 
