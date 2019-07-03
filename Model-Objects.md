@@ -16,3 +16,6 @@ Select the object in the table and click the Delete button <img src="https://git
 
 #### Highlight use
 Click the Highlight Use button <img src="https://github.com/zward/Amua/blob/gh-pages/images/highlight_16.png" width=12> to highlight occurrences of the selected object in the model.  (Click the Clear button <img src="https://github.com/zward/Amua/blob/gh-pages/images/clearEV.png" width=12> to remove highlighting.)
+
+#### Sorting objects
+The table of objects can be sorted by clicking on the header of the column you want to sort by.
