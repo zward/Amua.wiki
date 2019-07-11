@@ -3,6 +3,7 @@
 [Why does it say my probabilities do not sum to 1?](#Why-does-it-say-my-probabilities-do-not-sum-to-1)   
 [What is the order of operations at each node?](#What-is-the-order-of-operations-at-each-node)   
 [How do I increase the Java heap size?](#How-do-I-increase-the-Java-heap-size)   
+[How do I cite Amua?](#How-do-I-cite-Amua)   
 [How do I report a bug?](#How-do-I-report-a-bug)   
 [How do I request a new feature?](#How-do-I-request-a-new-feature)   
 [Is Amua stable?](#Is-Amua-stable)
@@ -35,6 +36,10 @@ You may need to request more memory than the default however.  For example, if y
 
 *Windows*: To create a shortcut, right-click on the Amua jar and select 'Create shortcut'.  In the shortcut properties edit the Target to be: `java -Xmx[choose memory] -jar [path to Amua.jar]`.  For example: `java -Xmx8g -jar C:\Users\zward\Dropbox\Amua\jars\Amua_0.2.1.jar`  will open Amua with a max heap size of 8GB. You can increase the heap size up to 4GB on a 32 bit system, or higher if you're on a 64 bit system.  Click 'Ok' and then double-click the shortcut to open Amua.  Check the system properties in the Error Log to make sure the maximum heap size has been increased.
 
+***
+#### How do I cite Amua?
+An Amua software paper is being developed and once published will be a citeable reference.  In the meantime, a simple suggested citation is 
+> Ward ZJ. Amua: An open source modeling framework. 2019. https://github.com/zward/Amua
 
 ***
 #### How do I report a bug?
