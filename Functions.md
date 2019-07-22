@@ -25,6 +25,8 @@ The following functions are available.  Most functions can be applied element-wi
 |`logb`  |Base-b Log|`logb(x,b)`: Returns the base-`b` logarithm of `x`|`x`: Real number `>0`<br> `b`: Real number `>0`|Yes|
 |`logGamma`   |Log-Gamma Function|`logGamma(x)`: Returns the log-Gamma function evaluated at `x`|Real number `>0`|Yes|
 |`log10`   |Base-10 Log|`log10(x)`: Returns the base-`10` logarithm of `x`|Real number `>0`|Yes|
+|`logit`   |Logit Function|`logit(p)`: Returns the log odds of probability `p`|`p`: Probability in `[0,1]`|Yes|
+|`logistic`|Logistic Function|`logistic(x)`: Returns the standard logistic transformation: `1/(1+exp(-x))`|`x`: Real number|Yes|
 |`max`   |Maximum|`max(a,b)`: Returns the maximum of `a` and `b`|`a`: Real number<br> `b`: Real number|No|
 |`min`   |Minimum|`min(a,b)`: Returns the minimum of `a` and `b`|`a`: Real number<br> `b`: Real number|No|
 |`probRescale`   |Probability Rescale|`probRescale(p,t1,t2)`: Rescales a probability `p` from from time interval `t1` to a new time interval `t2`|`p`: Probability in `[0,1]`<br> `t1`: Original time interval `>0`<br> `t2`: New time interval `>0`|Yes|
