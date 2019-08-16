@@ -9,7 +9,7 @@ Each mathematical object is represented internally as a `Numeric` object.  A `Nu
 * `INTEGER`: Integer (32-bit signed two's complement integer, which has a minimum value of -2<sup>31</sup> and a maximum value of 2<sup>31</sup>-1)
 * `DOUBLE`: Real number (double-precision 64-bit IEEE 754 floating point)
 * `BOOL`: Boolean value equal to `true` or `false`
-* `MATRIX`: Matrix (or vector) of `DOUBLE` elements.  A matrix can be defined as a [table](https://github.com/zward/Amua/wiki/Tables) or in the expression using square brackets: `[[1 , 2], [3, 4]]`
+* `MATRIX`: Matrix (or vector) of `DOUBLE` elements.  A matrix can be defined as a [table](https://github.com/zward/Amua/wiki/Tables) or in the expression using square brackets: `[[1 , 2], [3, 4]]`.  Individual elements are accessed by index (starting from 0), using square brackets. For example, the first element of a row vector is accessed as `vector[0]` (where `vector` is the name of the vector).  Matrix elements are accessed by `matrix[row,column]`.  See [matrix tables](https://github.com/zward/Amua/wiki/Tables#matrix-1) for more details.
 
 Amua dynamically infers each object's type and performs the appropriate operation.  An error will be thrown if object types are not conformable.
 
