@@ -21,6 +21,7 @@
 * [Model Runs](https://github.com/zward/Amua/wiki/Model-Runs)
     * [Base Case](https://github.com/zward/Amua/wiki/Base-Case)
     * [Sensitivity Analysis](https://github.com/zward/Amua/wiki/Sensitivity-Analysis)
+    * [Value of Information](https://github.com/zward/Amua/wiki/Value-of-Information)
     * [Batch Runs](https://github.com/zward/Amua/wiki/Batch-Runs)
     * [Scenarios](https://github.com/zward/Amua/wiki/Scenarios)
 * [Model Calibration](https://github.com/zward/Amua/wiki/Model-Calibration)
