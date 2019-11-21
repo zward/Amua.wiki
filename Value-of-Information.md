@@ -12,4 +12,4 @@ To calculate EVPPI Amua uses the algorithm described by Strong and Oakley (2013)
 
 ![EVPI](https://github.com/zward/Amua/blob/gh-pages/images/screenEVPPI.png)
 
-### Expected Vale of Sample Information (EVSI) - coming soon
+### Expected Value of Sample Information (EVSI) - coming soon
