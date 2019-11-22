@@ -7,6 +7,7 @@ The following matrix functions are available.  Matrix functions turn maroon in t
 |`det`    |Determinant|`det(X)`: Returns the determinant of `X`|`X`: Square matrix|
 |`diag`    |Matrix Diagonals|`diag(X)`: Returns the diagonal elements of `X` as a row vector|`X`: Square matrix|
 |`iden`    |Identity Matrix|`iden(n)`: Returns an identity matrix of size `n`|`n`: Size of identity matrix (Integer `>0`)|
+|`interpolate`|Linear Interpolation|`interpolate(x,X,Y)`: Returns a linear interpolation of `Y`at `x`|`x`: x-value at which to calculate interpolated value of y<br> `X`: Row vector of x values (in increasing order)<br> `Y`: Row vector of corresponding y values|
 |`inv`    |Inverse Matrix|`inv(X)`: Returns the inverse of `X` using LU decomposition|`X`: Square, non-singular matrix|
 |`ncol`    |Number of Columns|`ncol(X)`: Returns the number of columns in `X`|`X`: Matrix|
 |`norm`    |Matrix Norm|`norm(X)`: Returns the Frobenius norm of `X`|`X`: Matrix|
