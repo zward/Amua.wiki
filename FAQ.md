@@ -2,6 +2,7 @@
 [What is the difference between a parameter and a variable?](#What-is-the-difference-between-a-parameter-and-a-variable)   
 [Why does it say my probabilities do not sum to 1?](#Why-does-it-say-my-probabilities-do-not-sum-to-1)   
 [What is the order of operations at each node?](#What-is-the-order-of-operations-at-each-node)   
+[How do I sample from a Dirichlet distribution?](#How-do-I-sample-from-a-Dirichlet-distribution)   
 [How do I increase the Java heap size?](#How-do-I-increase-the-Java-heap-size)   
 [How do I cite Amua?](#How-do-I-cite-Amua)   
 [How do I report a bug?](#How-do-I-report-a-bug)   
@@ -27,6 +28,12 @@ Amua has a tolerance of 10<sup>-8</sup> set internally to deal with this issue, 
 3. Explicit variable updates (if applicable)
 4. Implicit (dependent) variable updates (if applicable)
 5. Child probabilities are calculated
+
+***
+#### How do I sample from a Dirichlet distribution?
+To sample from a Dirichlet distribution you can define a parameter (e.g. called `dirichlet`) with an expression: `Dir([1,5,4],~)`. The first argument supplies the row vector of alphas `[]`, and the second argument `~` says that you want to sample from the distribution.
+
+To get a value from this parameter (which is a random vector) you reference a particular index of the vector. For example, `dirichlet[0]` would return the first value, `dirichlet[1]` would return the second value, etc.
 
 ***
 #### How do I increase the Java heap size?
