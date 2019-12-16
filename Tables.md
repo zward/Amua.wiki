@@ -11,7 +11,7 @@ First select the table to copy in a spreadsheet (such as Excel), then click the 
 
 ## Table Types
 #### Lookup
-A lookup table returns the value that corresponds to a particular index.  The first column in a lookup table contains the table indices, and one or more columns of lookup values can be defined.  Index values must be unique and in ascending order. There are 4 lookup methods:
+A lookup table returns the value that corresponds to a particular index.  The first column in a lookup table contains the table indices, and one or more columns of lookup values can be defined.  Index values must be unique and in ascending order. There are 3 lookup methods:
 * Exact: Returns the value associated with the exact index.  If the exact index is not found the table returns `NaN`.
 * Truncate: Returns a value that is truncated (i.e. floor) for the index.  If the supplied index is below the minimum index the table returns `NaN`.
 * Interpolate : Returns a value that is interpolated between indices.  The following interpolation options are available:
