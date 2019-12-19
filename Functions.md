@@ -5,7 +5,7 @@ The following functions are available.  Most functions can be applied element-wi
 |:-------:|------|------------------|---------|--------------|
 |`abs`    |Absolute Value|`abs(x)`: Returns the absolute value of `x`|Real number|Yes|
 |`acos`   |Arccosine|`acos(x)`: Returns the arccosine of `x`|Real number in `[-1,1]`|Yes|
-|`asin`   |Arcsine|`acos(x)`: Returns the arcsine of `x`|Real number in `[-1,1]`|Yes|
+|`asin`   |Arcsine|`asin(x)`: Returns the arcsine of `x`|Real number in `[-1,1]`|Yes|
 |`atan`   |Arctangent|`atan(x)`: Returns the arctangent of `x`|Real number|Yes|
 |`bound`  |Bounded Value|`bound(x,a,b)`: Bounds `x` to be in `[a,b]`|`x`: Real number<br> `a`: Lower bound (inclusive), real number<br>	`b`: Upper bound (inclusive), real number|Yes|
 |`cbrt`   |Cube Root|`cbrt(x)`: Returns the cube root of `x`|Real number|Yes|
