@@ -21,7 +21,7 @@ The following functions are available.  Most functions can be applied element-wi
 |`hypot`   |Hypotenuse|`hypot(x,y)`: Returns `sqrt(x^2+y^2)` without intermediate overflow or underflow|`x`: Real number<br> `y`: Real number|No|
 |`if`   |If Function|`if(<expr>,a,b)`: Returns `a` if the expression is `true` and `b` if it is `false`|`<expr>`: Boolean expression to evaluate<br> `a`: Object returned if `true`<br> `b`: Object returned if `false`|Yes|
 |`invErf`   |Inverse Error Function|`invErf(x)`: Returns the inverse error function evaluated at `x`|Real number in `[-1,1]`|Yes|
-|`log`   |Natural Log|`floor(x)`: Returns the natural logarithm (base `e`) of `x`|Real number `>0`|Yes|
+|`log`   |Natural Log|`log(x)`: Returns the natural logarithm (base `e`) of `x`|Real number `>0`|Yes|
 |`logb`  |Base-b Log|`logb(x,b)`: Returns the base-`b` logarithm of `x`|`x`: Real number `>0`<br> `b`: Real number `>0`|Yes|
 |`logGamma`   |Log-Gamma Function|`logGamma(x)`: Returns the log-Gamma function evaluated at `x`|Real number `>0`|Yes|
 |`log10`   |Base-10 Log|`log10(x)`: Returns the base-`10` logarithm of `x`|Real number `>0`|Yes|
