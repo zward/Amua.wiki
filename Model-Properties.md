@@ -45,6 +45,7 @@ Additional properties can be set for [Markov Models](https://github.com/zward/Am
 |--------|-----------|
 |Max cycles|A backstop used to stop the simulation in case the termination condition is never met|
 |Show trace|Option to display the Markov trace or not after simulation|
+|Compile traces|Option to compile Markov traces from each chain into one window|
 |State Prevalence Decimals|Sets the decimal places for rounding state prevalence in the Markov Trace|
 |Half-cycle correction|If selected this will apply a half-cycle correction to the rewards in the first and last cycle of the simulation|
 |Discounting|A discount rate can be specified for each model dimension and the first cycle in which discounting should occur can also be specified|
