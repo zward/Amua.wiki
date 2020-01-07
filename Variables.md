@@ -7,7 +7,12 @@ At the beginning of the model, all Variables are initialized to the values enter
 ### Variable Updates
 Variables are updated via Variable Update <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> expressions attached to nodes (see below).  Any dependent variables will also be updated after all explicitly-defined variable updates are performed.
 
-Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> on the toolbar or pop-up menu.  Variable Updates are applied on entry to each node before any other node attributes are evaluated.  In Markov models, Variable Updates attached to a Markov Chain node <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12> will be performed at the beginning of each cycle (including cycle 0).
+Variable update expressions can be added to nodes by clicking the Add/Remove Variable Update button <img src="https://github.com/zward/Amua/blob/gh-pages/images/updateVariable_16.png" width=12> on the toolbar or pop-up menu.  Variable Updates are applied on entry to each node before any other node attributes are evaluated.  
+
+In Markov models, Variable Updates attached to a Markov Chain node <img src="https://github.com/zward/Amua/blob/gh-pages/images/markovChain_16.png" width=12> provide two fields - you can enter variable updates for one or both:
+- `V(t0)`: Updates are performed on entry to the Markov chain (i.e. only at the beginning of cycle 0).  This can be used to set variables that vary by chain.
+- `V(t+)`: Updates will be performed at the beginning of each cycle, starting at cycle 1.  This can be used to update variables that change every cycle for all states (e.g. age).
+
 
 Only one variable update field is provided per node, but multiple expressions can be entered by placing `;` symbols between each update expression. 
 
