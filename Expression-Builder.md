@@ -4,4 +4,4 @@ Amua interprets many types of [mathematical expressions](https://github.com/zwar
 
 Expressions can be developed by selecting from the available list of model elements and values.  First, select an Element.  Then choose a Value and click 'Insert Value' to add it to the current expression.  The description pane provides more information about each selected value, such as the required arguments.
 
-When you are finished building the expression click 'Insert Expression' to add it to the current model field.  The Expression Builder can also be used to define expressions for [Model Objects](https://github.com/zward/Amua/wiki/Model-Objects).
+When you are finished building the expression click 'Update Expression' to update the current model field.  The Expression Builder can also be used to define expressions for [Model Objects](https://github.com/zward/Amua/wiki/Model-Objects).
