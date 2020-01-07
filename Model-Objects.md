@@ -19,3 +19,9 @@ Click the Highlight Use button <img src="https://github.com/zward/Amua/blob/gh-p
 
 #### Sorting objects
 The table of objects can be sorted by clicking on the header of the column you want to sort by.
+ 
+#### Importing objects
+Model objects can be imported from other Amua models by going to Model -> Import... and selecting a model.
+Specified objects will then be imported into the current model with the option to overwrite existing objects with the same name.
+
+![One way screen](https://github.com/zward/Amua/blob/gh-pages/images/screenImportObjects.png)
