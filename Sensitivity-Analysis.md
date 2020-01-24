@@ -11,7 +11,7 @@
 Amua has several types of sensitivity analyses available.  Sensitivity analyses can only be run on [parameters](https://github.com/zward/Amua/wiki/Parameters), however, so if you want to include a model parameter in a sensitivity analysis make sure that it is defined first.  All sensitivity results can be exported to CSV files for use in other programs.
 
 ## One Way 
-Performs a one-way sensitivity analysis on the selected parameter in the table (highlighted in blue).  Enter a min/max value and the number of intervals.
+Performs a one-way sensitivity analysis on the selected parameter in the table (highlighted in blue).  Enter a min/max value and the number of intervals. The dashed line indicates the base case parameter value.
 
 ![One way screen](https://github.com/zward/Amua/blob/gh-pages/images/screenOneWay.png)
 
@@ -21,7 +21,9 @@ Creates a tornado diagram showing how sensitive the model results are to upper/l
 ![Tornado screen](https://github.com/zward/Amua/blob/gh-pages/images/screenTornado.png)
 
 ## Threshold Analysis
-Performs a one-way sensitivity analysis on the selected parameter and identifies the value at which 2 selected strategies yield the same outcome of interest.  A numerical ‘tolerance’ can be specified for what is considered ‘equal’ – i.e. how close the strategies have to be for them to be considered to intersect.  Setting a looser tolerance can help the model converge more quickly to an approximation when model outcomes are discrete (e.g. Monte Carlo simulation) and/or take a long time to run. 
+Performs a one-way sensitivity analysis on the selected parameter and identifies the value at which 2 selected strategies yield the same outcome of interest. The dashed line indicates the base case parameter value.
+
+A numerical ‘tolerance’ can be specified for what is considered ‘equal’ – i.e. how close the strategies have to be for them to be considered to intersect.  Setting a looser tolerance can help the model converge more quickly to an approximation when model outcomes are discrete (e.g. Monte Carlo simulation) and/or take a long time to run. 
 
 ![Threshold screen](https://github.com/zward/Amua/blob/gh-pages/images/screenThreshold.png)
 
