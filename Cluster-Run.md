@@ -4,7 +4,11 @@ Amua models can be run on a cluster computer, improving performance by allowing 
 Amua currently supports running probabilistic sensitivity analysis (PSA) on a cluster as of v0.3.0, and more cluster analysis options will be added in future versions.  (Note: This feature assumes that you have access to a cluster computer and are familiar with distributed computing workflows.)
 
 #### Cluster PSA
-![Cluster screen](https://github.com/zward/Amua/blob/gh-pages/images/screenCluster.png)
+Selecting "Use iteration as RNG seed" will seed each simulation in the PSA with the iteration number (i.e. index within the job array on the cluster).  This sets the seed for the first-order (Monte Carlo) uncertainty within each simulation. 
+Specifying a PSA seed will set the RNG seed used to sample the parameters.  This sets the seed for the second-order (parameter) uncertainty.
+If parameter sets are available as part of the model, selecting "Sample parameter sets" will sample a parameter set in each iteration.
+
+<img width=800 src="https://github.com/zward/Amua/blob/gh-pages/images/screenCluster.png">
 
 
 #### Setting up the Amua cluster environment
