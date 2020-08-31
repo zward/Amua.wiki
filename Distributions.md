@@ -7,6 +7,9 @@ Many common probability distributions are built-in to Amua.  Distributions can b
 * The cumulative probability (CDF) of a distribution - indicated by the argument _**F**_ 
 * The quantile (inverse CDF) of a distribution - indicated by the argument _**Q**_
 
+In addition to scalars, distributions also support vector (matrix) arguments, and will return a result matrix of the same shape.  For example,
+`Beta(2,1,~)` returns a single sample, `Beta(rep(2,10),rep(1,10),~)` returns a vector of 10 i.i.d. samples, and `Beta([[2,2],[2,2]], [[1,1],[1,1]], ~)`  returns a 2x2 matrix of samples. Matrix [table](https://github.com/zward/Amua/wiki/Tables) elements can also be used as arguments.  See FAQ: [How do I use a vector parameter?](https://github.com/zward/Amua/wiki/FAQ#How-do-I-use-a-vector-parameter)
+
 Distributions will turn green in the formula bar. Hovering over a distribution name in the formula bar will show a tool-tip with more information.  The [plot function](https://github.com/zward/Amua/wiki/Tools#plot-function) tool also provides an easy way to visualize distributions. 
 
 ## Types of Distributions
