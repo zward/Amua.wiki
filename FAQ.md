@@ -32,7 +32,19 @@ Amua has a tolerance of 10<sup>-8</sup> set internally to deal with this issue, 
 
 ***
 #### How do I use a vector parameter?
+A vector/matrix parameter (or variable) is a parameter that returns a matrix (i.e. not just a single number).  Many functions and distributions support vector arguments.  To reference a value from a vector parameter, the vector index to retrieve is specified using brackets: `[]`.  Indices begin at 0.  For example, a vector of 10 iid Beta distributions could be defined as a parameter called `betas`: `Beta(rep(2,10), rep(1,10), ~)`.  To retrieve the first sample from the vector parameter you would call `betas[0]`. (See [matrix tables](https://github.com/zward/Amua/wiki/Tables#matrix-1) for more information.)
+Matrix elements can also be used as arguments.  For example, a matrix table called `params` which contains two column vectors of Beta parameters (a,b) could be defined as:
 
+|a|b|
+|-|-|
+|1|3|
+|2|4|
+|3|5|
+|4|6|
+
+(Note: Column headers are not allowed when defining matrix tables, but are included above for illustrative purposes.)
+
+A vector parameter of Beta distributions called `betas` could then be defined using the columns of this matrix as parameters: `Beta(params[:,0], params[:,1], ~)`.  This would return a column vector of samples.
 
 ***
 #### How do I sample from a Dirichlet distribution?
