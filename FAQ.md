@@ -2,6 +2,7 @@
 [What is the difference between a parameter and a variable?](#What-is-the-difference-between-a-parameter-and-a-variable)   
 [Why does it say my probabilities do not sum to 1?](#Why-does-it-say-my-probabilities-do-not-sum-to-1)   
 [What is the order of operations at each node?](#What-is-the-order-of-operations-at-each-node)   
+[How do I use a vector parameter?](#How-do-I-use-a-vector-parameter)   
 [How do I sample from a Dirichlet distribution?](#How-do-I-sample-from-a-Dirichlet-distribution)   
 [How do I increase the Java heap size?](#How-do-I-increase-the-Java-heap-size)   
 [How do I cite Amua?](#How-do-I-cite-Amua)   
@@ -28,6 +29,10 @@ Amua has a tolerance of 10<sup>-8</sup> set internally to deal with this issue, 
 3. Explicit variable updates (if applicable)
 4. Implicit (dependent) variable updates (if applicable)
 5. Child probabilities are calculated
+
+***
+#### How do I use a vector parameter?
+
 
 ***
 #### How do I sample from a Dirichlet distribution?
