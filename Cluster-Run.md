@@ -4,8 +4,7 @@ Amua models can be run on a cluster computer, improving performance by allowing 
 Amua currently supports running probabilistic sensitivity analysis (PSA) on a cluster as of v0.3.0, and more cluster analysis options will be added in future versions.  (Note: This feature assumes that you have access to a cluster computer and are familiar with distributed computing workflows.)
 
 #### Cluster PSA
-
-
+![Cluster screen](https://github.com/zward/Amua/blob/gh-pages/images/screenCluster.png)
 
 
 #### Setting up the Amua cluster environment
