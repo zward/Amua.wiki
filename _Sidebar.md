@@ -24,6 +24,7 @@
     * [Value of Information](https://github.com/zward/Amua/wiki/Value-of-Information)
     * [Batch Runs](https://github.com/zward/Amua/wiki/Batch-Runs)
     * [Scenarios](https://github.com/zward/Amua/wiki/Scenarios)
+    * [Cluster Run](https://github.com/zward/Amua/wiki/Cluster-Run)
 * [Model Calibration](https://github.com/zward/Amua/wiki/Model-Calibration)
 * [Model Documentation](https://github.com/zward/Amua/wiki/Document-Model)
 * [Model Export](https://github.com/zward/Amua/wiki/Export)
