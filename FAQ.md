@@ -52,6 +52,8 @@ To sample from a Dirichlet distribution you can define a parameter (e.g. called 
 
 To get a value from this parameter (which is a random vector) you reference a particular index of the vector. For example, `dirichlet[0]` would return the first value, `dirichlet[1]` would return the second value, etc.
 
+Reminder: Enter ***C*** (complementary probability) as the probability for one of the branches to ensure that all sampled probabilities sum to 1.0 (see FAQ above: [Why does it say my probabilities do not sum to 1?](#Why-does-it-say-my-probabilities-do-not-sum-to-1)) 
+
 ***
 #### How do I increase the Java heap size?
 Amua runs on a Java Virtual Machine (JVM) which is allocated some memory when it starts up.  You can see how much memory is available by going to Help -> Error Log and scrolling to the bottom where it reports Heap - Max Memory.
