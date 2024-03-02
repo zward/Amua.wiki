@@ -66,7 +66,7 @@ You may need to request more memory than the default however.  For example, if y
 #### How do I cite Amua?
 Academic citation:   
 
-Ward ZJ. Amua – An Open-Source Modelling Framework and Probabilistic Programming Language. In: *Computational Epidemiology: Methods and Applications for Global Health*. Dissertation. Harvard University; 2021. 
+Ward ZJ. Amua – An Open-Source Modelling Framework and Probabilistic Programming Language. In: *Computational Epidemiology: Methods and Applications for Global Health*. Dissertation. Harvard University; 2021. https://github.com/zward/Amua
 
 Or a simpler citation:   
 
