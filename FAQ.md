@@ -64,8 +64,13 @@ You may need to request more memory than the default however.  For example, if y
 
 ***
 #### How do I cite Amua?
-An Amua software paper is being developed and once published will be a citeable reference.  In the meantime, a simple suggested citation is 
-> Ward ZJ. Amua: An open source modeling framework. 2019. https://github.com/zward/Amua
+Academic citation:   
+
+Ward ZJ. Amua – An Open-Source Modelling Framework and Probabilistic Programming Language. In: *Computational Epidemiology: Methods and Applications for Global Health*. Dissertation. Harvard University; 2021. 
+
+Or a simpler citation:   
+
+Ward ZJ. Amua: An open source modeling framework. 2019. https://github.com/zward/Amua
 
 ***
 #### How do I report a bug?
