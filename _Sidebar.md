@@ -1,5 +1,6 @@
 * [Home](https://github.com/zward/Amua/wiki/Home)
 * [Getting Started](https://github.com/zward/Amua/wiki/Getting-Started)
+* [Tutorials](https://github.com/zward/Amua/wiki/Tutorials)
 * [Development Environment](https://github.com/zward/Amua/wiki/Environment)
     * [Workspace](https://github.com/zward/Amua/wiki/Workspace)
     * [Expression Builder](https://github.com/zward/Amua/wiki/Expression-Builder)
