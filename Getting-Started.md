@@ -22,7 +22,7 @@ You have a couple options to start the program on a Mac:
 ```
 #!/bin/sh
 cd `dirname $0`
-java -Xdock:name=Amua -Xdock:icon=logo_48.png -jar Amua_0.3.4.jar
+java -Xdock:name=Amua -Xdock:icon=logo_48.png -jar Amua_0.3.5.jar
 ```
    - Save it as 'LaunchAmua.command'
 
