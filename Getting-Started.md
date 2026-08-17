@@ -3,7 +3,7 @@ Getting started is easy!
 Follow the steps below to download and open Amua.  There are also some online [tutorials](https://github.com/zward/Amua/wiki/Tutorials) to help get you started.
 
 - Make sure [Java](https://www.java.com/en/download/) is installed on your computer (1.8 or later).  (It probably already is.)   
-- Download [Amua](https://github.com/zward/Amua/releases/download/v0.3.5/Amua_0.3.5.jar) (latest release: 0.3.5).  Copy the jar to a directory where you can easily find it.
+- Download [Amua](https://github.com/zward/Amua/releases/download/v0.3.6/Amua_0.3.6.jar) (latest release: 0.3.6).  Copy the jar to a directory where you can easily find it.
 
 *Windows*   
 - Double-click on the jar to start the program.   
@@ -22,7 +22,7 @@ You have a couple options to start the program on a Mac:
 ```
 #!/bin/sh
 cd `dirname $0`
-java -Xdock:name=Amua -Xdock:icon=logo_48.png -jar Amua_0.3.5.jar
+java -Xdock:name=Amua -Xdock:icon=logo_48.png -jar Amua_0.3.6.jar
 ```
    - Save it as 'LaunchAmua.command'
 
